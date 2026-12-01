@@ -114,13 +114,13 @@ command = "trinity"
 </details>
 
 <details>
-<summary>Remote clients (HTTP)</summary>
+<summary>Remote clients and claude.ai custom connectors (HTTP)</summary>
 
-```bash
-trinity --http --host 0.0.0.0 --port 8000
-```
+claude.ai needs a running HTTPS endpoint, not a repository link. Any host that sets `$PORT` works with no flags: `trinity` then serves stateless Streamable HTTP on `0.0.0.0:$PORT/mcp`, with a health check at `/healthz`.
 
-The endpoint is `/mcp`. Clients that take a URL need it behind a public HTTPS address; hosting is not part of this repository.
+- **Render (free):** New, Blueprint, pick this repository (`render.yaml`). Connector URL: `https://<service>.onrender.com/mcp`. The free plan sleeps after about 15 idle minutes, so the first call after a nap takes 30 to 50 seconds.
+- **Any container host:** the `Dockerfile` (Hugging Face Spaces, Fly, Railway, Cloud Run).
+- **Locally:** `trinity --http --port 8000`, endpoint `http://127.0.0.1:8000/mcp`.
 </details>
 
 ## Try it
