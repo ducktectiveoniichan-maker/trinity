@@ -129,3 +129,11 @@ Hand annotations live in `data/annotations/*.jsonl`, one JSON line per question 
 ```bash
 pip install ".[test]" && pytest -q
 ```
+
+## Hosting it for claude.ai (custom connector)
+
+claude.ai needs a running HTTPS endpoint, not a repo link. Any host that sets `$PORT` works with no flags:
+`trinity` then serves stateless Streamable HTTP on `0.0.0.0:$PORT/mcp`, with a health check at `/healthz`.
+
+- **Render (free):** New > Blueprint > this repo (`render.yaml`). Connector URL: `https://<service>.onrender.com/mcp`.
+- **Any container host:** the `Dockerfile` (Hugging Face Spaces, Fly, Railway, Cloud Run).

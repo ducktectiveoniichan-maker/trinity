@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 from importlib import resources
 from typing import Literal
 
@@ -188,11 +189,21 @@ def plan(weeks: str = "8", hours_per_day: str = "4") -> str:
     return (f"Build my SSC CGL Tier-I plan: {weeks} weeks, {hours_per_day} hours a day.\n\n" + FO.exam_brief("plan"))
 
 
+@mcp.custom_route("/healthz", methods=["GET"])
+async def healthz(_request):
+    """Liveness probe for hosts (Render, Fly, Spaces). Touches the ledger so a broken data file fails it."""
+    from starlette.responses import JSONResponse
+    return JSONResponse({"ok": True, "version": __version__, "topics": len(M.memory()["topics"])})
+
+
 def main() -> None:
+    # A host that sets $PORT (Render, Railway, Fly, Cloud Run, Spaces) gets HTTP on 0.0.0.0 with no flags.
+    env_port = os.environ.get("PORT")
     ap = argparse.ArgumentParser(prog="trinity", description="Trinity MCP server for SSC CGL")
-    ap.add_argument("--http", action="store_true", help="serve Streamable HTTP instead of stdio")
-    ap.add_argument("--host", default="127.0.0.1")
-    ap.add_argument("--port", type=int, default=8000)
+    ap.add_argument("--http", action="store_true", default=bool(env_port),
+                    help="serve Streamable HTTP instead of stdio (implied when $PORT is set)")
+    ap.add_argument("--host", default=os.environ.get("HOST", "0.0.0.0" if env_port else "127.0.0.1"))
+    ap.add_argument("--port", type=int, default=int(env_port or 8000))
     ap.add_argument("--brief", metavar="QUERY", help="print a brief for QUERY and exit")
     ap.add_argument("--intent", default="notes", choices=FO.INTENTS)
     ap.add_argument("--depth", type=int, default=3)
@@ -201,7 +212,10 @@ def main() -> None:
         print(FO.brief(a.brief, a.intent, a.depth))
         return
     if a.http:
-        mcp.run(transport="streamable-http", host=a.host, port=a.port)
+        # Stateless + JSON: every request stands alone, so restarts, cold starts and multiple
+        # instances never strand a client on a dead session id. Trinity keeps no per-client state.
+        mcp.run(transport="streamable-http", host=a.host, port=a.port,
+                stateless_http=True, json_response=True)
     else:
         mcp.run()
 
