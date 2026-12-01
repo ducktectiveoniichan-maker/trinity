@@ -1,0 +1,404 @@
+{
+  "title": "SSC CGL exam pattern — official history of revisions",
+  "compiled_on": "2026-12-01",
+  "compiled_on_zone": "Asia/Calcutta (IST, UTC+5:30)",
+  "eras": [
+    {
+      "era_id": "pre-2016-omr-interview",
+      "label": "Until CGL 2015: OMR/pen-paper, interview for many posts",
+      "in_force_for_cycles": [
+        "CGL 2010",
+        "CGL 2011",
+        "CGL 2012",
+        "CGL 2013",
+        "CGL 2014",
+        "CGL 2015"
+      ],
+      "revised_in_year": null,
+      "revision_date": null,
+      "tiers": [
+        {
+          "tier": "Tier-I",
+          "mode": "Written objective (OMR / pen-paper)",
+          "questions": 200,
+          "marks": 200,
+          "duration_minutes": 120,
+          "sections": [
+            {
+              "name": "General Intelligence & Reasoning",
+              "questions": 50,
+              "marks": 50
+            },
+            {
+              "name": "General Awareness",
+              "questions": 50,
+              "marks": 50
+            },
+            {
+              "name": "Quantitative Aptitude",
+              "questions": 50,
+              "marks": 50
+            },
+            {
+              "name": "English Comprehension",
+              "questions": 50,
+              "marks": 50
+            }
+          ],
+          "negative_marking": "0.25 marks per wrong answer (explicit in the official 2015 notice; the 2010 notice uses the same 50+50+50+50 / 2-hour structure)",
+          "language": "Bilingual except English section"
+        },
+        {
+          "tier": "Tier-II",
+          "mode": "Written objective (OMR / pen-paper), over two days",
+          "papers": "Paper-I Quantitative Abilities 200 marks / 100 questions / 2 hours; Paper-II English Language & Comprehension 200 marks / 200 questions / 2 hours; Paper-III Statistics or similar 200 marks for statistical posts (paper titles vary slightly by year).",
+          "negative_marking": "Official 2015 notice: 0.25 in Paper-II and 0.50 in Paper-I and Paper-III per wrong answer."
+        },
+        {
+          "tier": "Tier-III",
+          "mode": "Personality test / interview and/or Computer Proficiency Test / skill test, depending on the post. Some Group C posts (e.g. auditors, UDCs, tax assistants in 2010) had no interview."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sscsr.gov.in/Documents/cgle2010%20NOTICE.pdf",
+          "what": "Official 2010 notice (Wayback copy in this folder)"
+        },
+        {
+          "url": "https://sscportal.in/sites/default/files/SSC-CGL-2015-Notification_www.sscportal.in_.pdf",
+          "what": "Official 2015 notice (sscportal-hosted copy)"
+        }
+      ]
+    },
+    {
+      "era_id": "2016-original-notice-no-interview",
+      "label": "CGL 2016 original notice (early 2016): interview removed, still 200-mark/2-hour Tier-I, OMR unless SSC switched mode",
+      "in_force_for_cycles": [
+        "CGL 2016 original notice only — superseded before the papers were finally held"
+      ],
+      "revised_in_year": 2016,
+      "revision_date": "2016-01-01 (interviews for non-gazetted posts dispensed with, as implemented in the CGL 2016 notice); original CGL 2016 notice reserved the right to conduct Tier-I/II in computer-based mode",
+      "change_summary": "Interview component dispensed with. Tier-III in this notice is CPT/skill test/document verification, not a descriptive paper. Tier-I still 200 marks / 2 hours with 0.25 negative marking (same marking structure as 2015).",
+      "tiers": [
+        {
+          "tier": "Tier-I",
+          "mode": "Written objective (notice still describes a 2-hour 200-mark paper)",
+          "marks": 200,
+          "duration_minutes": 120,
+          "negative_marking": "0.25 per wrong answer"
+        },
+        {
+          "tier": "Tier-II",
+          "mode": "Written objective, two days",
+          "marks": "400 for most posts (Paper-I 200 + Paper-II 200)"
+        },
+        {
+          "tier": "Tier-III",
+          "mode": "CPT / skill test (wherever applicable) / document verification — no interview"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sscportal.in/sites/default/files/SSC-CGL-2016-Notification_www.sscportal.in_.pdf",
+          "what": "Official 2016 original notice (sscportal-hosted copy), paras 9.1–9.2"
+        }
+      ]
+    },
+    {
+      "era_id": "2016-07-revised-cbt-descriptive",
+      "label": "From 1 July 2016 through CGL 2021: CBT + descriptive Tier-III + skill tests (four tiers)",
+      "in_force_for_cycles": [
+        "CGL 2016 (as finally held)",
+        "CGL 2017",
+        "CGL 2018",
+        "CGL 2019",
+        "CGL 2020",
+        "CGL 2021"
+      ],
+      "revised_in_year": 2016,
+      "revision_date": "2016-07-01 (revised scheme uploaded on the Commission website); SSC Annual Report 2022-23 dates the OMR→CBM migration from June 2016",
+      "change_summary": "Tier-I and Tier-II moved to computer-based mode. Tier-I cut from 200 questions to 100 questions, still 200 marks; duration in the 1 July 2016 revised scheme was 75 minutes (100 minutes for eligible scribe/VH). Negative marking in Tier-I became 0.50 per wrong answer. A new pen-and-paper descriptive paper (essay/précis/letter/application, English or Hindi, 100 marks, 60 minutes) was introduced as Tier-III. DEST/CPT became Tier-IV (qualifying, post-specific). Final merit used Tiers I+II+III, with all tiers to be qualified separately and no sectional cut-off (as stated in the contemporary reproduction of the revised scheme). By the official CGL 2019 notice, Tier-I duration is written as 60 minutes (1 hour; 1 hour 20 minutes for eligible scribes). Official 2017 and 2018 notices were not obtained, so the exact cycle in which 75 minutes became 60 minutes is not confirmed from a Commission PDF in this folder (it is already 60 minutes in 2019–2021 notices).",
+      "tiers": [
+        {
+          "tier": "Tier-I",
+          "mode": "CBT, objective MCQ",
+          "questions": 100,
+          "marks": 200,
+          "duration_minutes": "75 (1 July 2016 scheme); 60 by the 2019 official notice",
+          "negative_marking": "0.50 per wrong answer",
+          "sections": [
+            {
+              "name": "General Intelligence & Reasoning",
+              "questions": 25,
+              "marks": 50
+            },
+            {
+              "name": "General Awareness",
+              "questions": 25,
+              "marks": 50
+            },
+            {
+              "name": "Quantitative Aptitude",
+              "questions": 25,
+              "marks": 50
+            },
+            {
+              "name": "English Comprehension",
+              "questions": 25,
+              "marks": 50
+            }
+          ]
+        },
+        {
+          "tier": "Tier-II",
+          "mode": "CBT, objective MCQ",
+          "papers": "Paper-I Quantitative Abilities 200 marks / typically 100 questions / 2 hours, 0.50 negative; Paper-II English 200 marks / 200 questions / 2 hours, 0.25 negative; Paper-III Statistics (JSO etc.); Paper-IV General Studies (Finance & Economics) for AAO in this era. Exact paper numbering is as in the year-wise notice.",
+          "negative_marking": "Official 2019–2021 notices: 0.25 per wrong answer in Paper-II (English) and 0.50 in the other Tier-II papers (as printed)."
+        },
+        {
+          "tier": "Tier-III",
+          "mode": "Pen and paper, descriptive (English or Hindi)",
+          "marks": 100,
+          "duration_minutes": 60
+        },
+        {
+          "tier": "Tier-IV",
+          "mode": "DEST (data entry skill test) and/or CPT (computer proficiency), qualifying, post-specific, plus document verification"
+        }
+      ],
+      "other_changes": [
+        {
+          "date": "2019-02-07",
+          "what": "Official normalization formula for multi-shift CBT exams published as Commission Notice No. 1-1/2018-P&P-I dated 07-02-2019, later cited in CGL 2022–2024 notices."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/AnnualReport/Annual_Report_2022-23_English.pdf",
+          "what": "Official annual report on June 2016 CBM migration"
+        },
+        {
+          "url": "https://sscportal.in/cgl/2016/revised-syllabus",
+          "what": "Reproduction of the 1 July 2016 revised scheme (official PDF not re-fetched)"
+        },
+        {
+          "url": "https://ssc.gov.in/api/attachment/uploads/Archives/notice_CGLE_22102019.pdf",
+          "what": "Official 2019 notice — 60-minute Tier-I, four-tier scheme"
+        },
+        {
+          "url": "https://ssc.gov.in/api/attachment/uploads/Archives/notice_CGLE_29122020.pdf",
+          "what": "Official 2020 notice"
+        },
+        {
+          "url": "https://ssc.gov.in/api/attachment/uploads/Archives/notice_CGLE_23122021.pdf",
+          "what": "Official 2021 notice"
+        }
+      ]
+    },
+    {
+      "era_id": "2022-two-tier",
+      "label": "From CGL 2022: two-tier CBT, descriptive paper removed, skill tests folded into Tier-II",
+      "in_force_for_cycles": [
+        "CGL 2022",
+        "CGL 2023"
+      ],
+      "revised_in_year": 2022,
+      "revision_date": "Applied with effect from the CGL 2022 notice published on 17.09.2022, after the Expert Committee report of 08.08.2022 and DoP&T approval dated 10.09.2022 (SSC Annual Report 2022-23 paras 1.29–1.30, including the heading “Removal of Descriptive Paper”).",
+      "change_summary": "Graduate-level exams reduced to two CBT tiers. Tier-III descriptive paper removed. Computer Knowledge Test and DEST became modules/sections of Tier-II Paper-I (qualifying, with higher standards for posts that previously had CPT/DEST). Tier-I remains 100 questions / 200 marks / 1 hour / 0.50 negative. Tier-II Paper-I is a multi-section paper (Maths, Reasoning, English, GA, Computer Knowledge, DEST) with 3-mark questions in the merit sections (e.g. 60 questions × 3 = 180; 70 × 3 = 210) and 1-mark negative marking in those sections. Paper-II (Statistics, 100 questions × 2 = 200 marks) is for JSO (and, in later notices, Statistical Investigator Gr. II). Paper-III (General Studies — Finance and Economics, 200 marks) is for Assistant Audit Officer / Assistant Accounts Officer in the 2022 and 2023 notices. Normalization under the 07-02-2019 notice.",
+      "tiers": [
+        {
+          "tier": "Tier-I",
+          "mode": "CBT, objective MCQ",
+          "questions": 100,
+          "marks": 200,
+          "duration_minutes": 60,
+          "negative_marking": "0.50 per wrong answer",
+          "sections": [
+            {
+              "name": "General Intelligence and Reasoning",
+              "questions": 25,
+              "marks": 50
+            },
+            {
+              "name": "General Awareness",
+              "questions": 25,
+              "marks": 50
+            },
+            {
+              "name": "Quantitative Aptitude",
+              "questions": 25,
+              "marks": 50
+            },
+            {
+              "name": "English Comprehension",
+              "questions": 25,
+              "marks": 50
+            }
+          ],
+          "qualifying_note": "Used for shortlisting to Tier-II; merit for final selection is based on Tier-II as specified in the notice."
+        },
+        {
+          "tier": "Tier-II",
+          "mode": "CBT",
+          "papers": "Paper-I (compulsory, two sessions on the same day: Session-I 2 hours 15 minutes covering Sections I–III; Session-II 15 minutes DEST). Paper-II Statistics 2 hours. Paper-III Finance & Economics 2 hours (AAO posts).",
+          "negative_marking": "1 mark per wrong answer in Paper-I Sections I–II and the computer-knowledge module; 0.50 in Paper-II and Paper-III (as printed in the 2022/2023 notices)."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/AnnualReport/Annual_Report_2022-23_English.pdf",
+          "what": "Official account of the Expert Committee and removal of the descriptive paper"
+        },
+        {
+          "url": "https://ssc.gov.in/api/attachment/uploads/Archives/notice_CGLE_17092022.pdf",
+          "what": "Official CGL 2022 notice — first two-tier cycle"
+        },
+        {
+          "url": "https://ssc.gov.in/api/attachment/uploads/Archives/notice_CGLE_03042023.pdf",
+          "what": "Official CGL 2023 notice (still includes Paper-III for AAO)"
+        }
+      ]
+    },
+    {
+      "era_id": "2024-2025-no-paper-iii",
+      "label": "CGL 2024 and CGL 2025: two-tier scheme continues, Paper-III / AAO omitted",
+      "in_force_for_cycles": [
+        "CGL 2024",
+        "CGL 2025"
+      ],
+      "revised_in_year": 2024,
+      "revision_date": "Visible in the official CGL 2024 notice dated 24-06-2024 and continued in the official CGL 2025 notice dated 09-06-2025. Neither notice lists Assistant Audit Officer / Assistant Accounts Officer or a Finance & Economics paper. Tier-II is described as Paper-I (compulsory) and Paper-II (Statistics for JSO and Statistical Investigator Gr. II only).",
+      "change_summary": "Same two-tier CBT architecture as 2022, but Paper-III (General Studies — Finance and Economics) is absent because AAO/AP AO posts were not part of these cycles. Current official static scheme PDF (CGL.pdf) on ssc.gov.in also describes only Paper-I and Paper-II. Normalization in the 2024 notice still cites Notice No. 1-1/2018-P&P-I dated 07-02-2019; the 2026 notice later points to a newer normalization notice dated 02-06-2025.",
+      "tiers": [
+        {
+          "tier": "Tier-I",
+          "mode": "CBT",
+          "questions": 100,
+          "marks": 200,
+          "duration_minutes": 60,
+          "negative_marking": "0.50"
+        },
+        {
+          "tier": "Tier-II",
+          "mode": "CBT",
+          "papers": "Paper-I compulsory (sections as in 2022, including qualifying Computer Knowledge and DEST). Paper-II Statistics only for specified statistical posts. No Paper-III.",
+          "negative_marking": "1 mark in Paper-I merit/computer sections; 0.50 in Paper-II."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CGLE_2024_06_24.pdf",
+          "what": "Official CGL 2024 notice"
+        },
+        {
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/CGLE_2025%20Notice_Approved%20final_09062025.pdf",
+          "what": "Official CGL 2025 notice"
+        },
+        {
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Static/CGL.pdf",
+          "what": "Current official static scheme PDF (Paper-I & Paper-II only)"
+        }
+      ]
+    },
+    {
+      "era_id": "2026-sectional-timers-paper-iii-returns",
+      "label": "CGL 2026: Paper-III returns; sectional timers in Tier-I and Tier-II Paper-I",
+      "in_force_for_cycles": [
+        "CGL 2026"
+      ],
+      "revised_in_year": 2026,
+      "revision_date": "Official CGL 2026 notice (applications open 21.05.2026). Normalization procedure: Commission notice dated 02-06-2025.",
+      "change_summary": "Two-tier CBT continues, but (1) Paper-III (General Studies — Finance and Economics, 100 questions × 2 = 200 marks) is restored for candidates shortlisted for the relevant AAO/accounts posts; (2) Tier-I, although still 100 questions / 200 marks / 1 hour overall, is conducted with a sectional timer of 15 minutes for each of the four subjects (20 minutes per subject for eligible scribes); (3) Tier-II Paper-I also uses sectional timers (the notice specifies, for example, 30 minutes plus scribe extra for Section-I subjects). Negative marking: 0.50 in Tier-I; 1 mark in Paper-I Sections I–III; 0.50 in Paper-II and Paper-III.",
+      "tiers": [
+        {
+          "tier": "Tier-I",
+          "mode": "CBT with sectional timer",
+          "questions": 100,
+          "marks": 200,
+          "duration_minutes": 60,
+          "sectional_timer": "15 minutes per subject (20 minutes per subject for eligible scribes)",
+          "negative_marking": "0.50"
+        },
+        {
+          "tier": "Tier-II",
+          "mode": "CBT with sectional timers in Paper-I",
+          "papers": "Paper-I compulsory (four sections including Computer Knowledge and DEST). Paper-II Statistics. Paper-III Finance and Economics.",
+          "negative_marking": "1 mark in Paper-I Sections I–III; 0.50 in Paper-II and Paper-III."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ssc.gov.in",
+          "what": "Official CGL 2026 notice (local: /workspace/ssc-cgl/papers/official/notice-boards/2026/Notice_of_adv_cgl_2026.pdf)"
+        }
+      ]
+    }
+  ],
+  "revision_years": [
+    {
+      "year": 2016,
+      "date": "2016-01-01 / CGL 2016 notice",
+      "one_liner": "Interviews dropped for CGL; original 2016 notice still used a 200-mark / 2-hour Tier-I and made Tier-III = skill test / DV.",
+      "source": "CGL 2016 original notice para 9.2"
+    },
+    {
+      "year": 2016,
+      "date": "2016-06 to 2016-07-01",
+      "one_liner": "Objective papers move from OMR to CBT; 1 July 2016 revised scheme cuts Tier-I to 100 questions / 75 minutes / 0.50 negative and adds a 100-mark descriptive Tier-III (DEST/CPT as Tier-IV).",
+      "source": "SSC Annual Report 2022-23; contemporary official revised-scheme notice of 1 July 2016 (reproduced on sscportal)"
+    },
+    {
+      "year": 2019,
+      "date": "2019-02-07",
+      "one_liner": "Commission publishes the official multi-shift normalization formula used in later CGL notices.",
+      "source": "Notice No. 1-1/2018-P&P-I dated 07-02-2019, cited in CGL 2022–2024 notices"
+    },
+    {
+      "year": 2019,
+      "date": "CGL 2019 notice (22-10-2019)",
+      "one_liner": "Official notice writes Tier-I duration as 60 minutes (the 2016 revised scheme had said 75 minutes; 2017–2018 official notices were not obtained to pin the exact switch).",
+      "source": "Official CGL 2019 notice"
+    },
+    {
+      "year": 2022,
+      "date": "2022-09-17",
+      "one_liner": "Two-tier restructure: descriptive paper removed; Computer Knowledge and DEST folded into Tier-II Paper-I; Papers II–III remain for JSO/AAO.",
+      "source": "CGL 2022 notice; Annual Report 2022-23 (committee 08.08.2022, DoP&T 10.09.2022)"
+    },
+    {
+      "year": 2024,
+      "date": "2024-06-24",
+      "one_liner": "Paper-III (Finance & Economics) and AAO posts are omitted from the official scheme; only Paper-I and Statistics Paper-II remain in Tier-II.",
+      "source": "Official CGL 2024 and 2025 notices"
+    },
+    {
+      "year": 2025,
+      "date": "2025-06-02 / 2025-06-09",
+      "one_liner": "CGL 2025 keeps the 2024 two-paper Tier-II structure; a new normalization notice dated 02-06-2025 is cited from the 2026 cycle onward.",
+      "source": "Official CGL 2025 and 2026 notices"
+    },
+    {
+      "year": 2026,
+      "date": "2026-05-21",
+      "one_liner": "Paper-III returns; sectional timers added in Tier-I (15 minutes per subject) and in Tier-II Paper-I.",
+      "source": "Official CGL 2026 notice"
+    }
+  ],
+  "caveats": [
+    "Always prefer the year’s official notice if it conflicts with a later static scheme PDF (the static CGL.pdf on ssc.gov.in currently describes the two-tier, two-paper version and does not include the 2026 sectional timers or Paper-III).",
+    "The exact year in which Tier-I duration changed from 75 minutes (1 July 2016 scheme) to 60 minutes is not confirmed from an official 2017 or 2018 notice in this folder; it is 60 minutes in the official 2019–2025 notices.",
+    "No question or answer in this dataset has been fabricated. Official shift-wise CBT keys are typically issued only through time-limited candidate logins.",
+    "Secondary claim that the 75→60-minute Tier-I change happened in 2017 (BankExamsToday, May 2017; a Scribd copy of a notification) is not promoted: no official 2017 SSC PDF was obtained. See secondary_claims."
+  ],
+  "secondary_claims": {
+    "tier1_75_to_60_in_2017": {
+      "claim": "Tier-I duration was cut from 75 to 60 minutes in 2017.",
+      "status": "secondary_not_promoted",
+      "sources_seen": [
+        "BankExamsToday (May 2017 article)",
+        "A Scribd copy of a notification (not an official ssc.gov.in PDF in this folder)"
+      ],
+      "decision": "Official 2017 notice was not obtained. Official duration is 75 minutes in the 1 July 2016 revised scheme and 60 minutes from the official CGL 2019 notice onward. The exact switch year remains a gap."
+    }
+  }
+}

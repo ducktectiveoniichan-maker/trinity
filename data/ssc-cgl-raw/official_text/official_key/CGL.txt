@@ -1,0 +1,93 @@
+                    COMBINED GRADUATE LEVEL EXAMINATION
+                                   Scheme of the Examination
+
+
+The examination consists of two tiers of Computer Based Examination and the details are as follows:
+1.       Tier-I
+2.       Tier-II
+
+
+1.       Scheme of Tier-I Examination:
+
+
+ Tier Subject                             Number of     Maximum Time allowed
+                                          Questions      Marks
+
+     I      A. General Intelligence             25            50
+               and Reasoning
+
+            B. General Awareness                25            50     1 hour
+
+                                                                     (1 hour and 20 minutes for the
+            C. Quantitative Aptitude            25            50     candidates eligible for scribe as
+                                                                     per Para-7.1, 7.2 and 7.3)
+
+            D. English Comprehension            25            50
+
+
+
+
+     a) Tier-I will consist of Objective Type, Multiple choice questions. The questions will be set
+        both in English & Hindi except for English Comprehension.
+
+     b) There will be negative marking of 0.50 for each wrong answer.
+2.        Scheme of Tier-II Examination:
+                                                         Number of Maximum
+Tier      Paper    Session      Subject                                    Time allowed
+                                                         Questions Marks
+
+
+                                Section-I:
+
+                                Module-I:
+                                Mathematical Abilities       30          60*3
+
+                                Module-II: Reasoning                     = 180    1 hour
+                                and General                  30
+                                                                                  (For each section)
+                                Intelligence.
+                                                          Total = 60
+                                                                                  (1 hours and 20
+                   Session-I
+                                                                                  minutes      for     the
+                                Section-II:                                       candidates      eligible
+                   (2 hours
+                   and 15       Module-I: English                                 for scribe as per Para-
+                                                                                  7.1, 7.2 and 7.3)
+          Paper-I: minutes)     Language and                 45
+                                                                         70*3
+                                Comprehension
+                                                                         = 210
+                                Module-II: General           25
+                                Awareness
+     II                                                   Total = 70
+
+                                Section-III:
+                                                                         20*3     15 Minutes
+                                                             20
+                                Module-I: Computer                                (For each module)
+                                Knowledge Module                          = 60
+                                                                                  (20 minutes for the
+                   Session-II Section-III:
+                                                                                  candidates     eligible
+                                                      One Data
+                   (15          Module-II: Data Entry Entry Task           -      for scribe as per Para-
+                   minutes)     Speed Test Module                                 7.1, 7.2 and 7.3)
+
+
+
+                                                                         100*2 2 hours
+                                                                               (2 hours and 40
+            Paper-II            Statistics                               = 200 minutes      for     the
+                                                             100               candidates      eligible
+                                                                               for scribe as per Para-
+                                                                               7.1, 7.2 and 7.3)
+
+
+a) Tier-II will include conducting of Paper-I & Paper-II in separate shift(s)/ day(s).
+b)    Paper-I is compulsory for all the posts.
+c) Paper-II will be for only those candidates who apply for the posts of Junior Statistical Officer
+(JSO) in the Ministry of Statistics and Programme Implementation and Statistical Investigator Grade-
+II in the office of Registrar General of India (M/o Home Affairs) and who are shortlisted in Tier-I for
+these Posts.
+

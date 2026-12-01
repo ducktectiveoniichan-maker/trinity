@@ -1,0 +1,525 @@
+{
+  "schema_version": "1.0",
+  "title": "DSM-style topic dependencies for SSC CGL",
+  "compiled_on": "2026-12-01",
+  "compiled_on_zone": "Asia/Calcutta",
+  "disclaimer": "Edges are expert-derived study/prerequisite relations, not official SSC maps. They are for Design Structure Matrix analysis only.",
+  "edge_types": [
+    "prerequisite",
+    "related"
+  ],
+  "edges": [
+    {
+      "from": "qa.whole_numbers",
+      "to": "qa.decimals_fractions",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Fractions and decimals rest on whole-number operations."
+    },
+    {
+      "from": "qa.decimals_fractions",
+      "to": "qa.number_relationships",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Ratio-like relationships often use fraction notation."
+    },
+    {
+      "from": "qa.percentage",
+      "to": "qa.profit_loss",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Profit and loss is computed as a percentage of cost or selling price."
+    },
+    {
+      "from": "qa.percentage",
+      "to": "qa.discount",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Discount is a percentage of marked price."
+    },
+    {
+      "from": "qa.percentage",
+      "to": "qa.interest",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Simple and compound interest are percentage-growth models."
+    },
+    {
+      "from": "qa.interest",
+      "to": "qa.interest.simple",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Simple interest is a specialisation of the interest heading."
+    },
+    {
+      "from": "qa.interest",
+      "to": "qa.interest.compound",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Compound interest is a specialisation of the interest heading."
+    },
+    {
+      "from": "qa.ratio_proportion",
+      "to": "qa.partnership",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Partnership shares follow ratio."
+    },
+    {
+      "from": "qa.ratio_proportion",
+      "to": "qa.mixture_alligation",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Alligation is a ratio method for mixtures."
+    },
+    {
+      "from": "qa.ratio_proportion",
+      "to": "qa.time_work",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Work rates are typically handled as ratios."
+    },
+    {
+      "from": "qa.ratio_proportion",
+      "to": "qa.time_distance",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Speed-distance-time often uses proportion."
+    },
+    {
+      "from": "qa.algebra.identities",
+      "to": "qa.algebra.surds",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Surd simplification uses algebraic identities."
+    },
+    {
+      "from": "qa.algebra.identities",
+      "to": "qa.algebra.graphs_linear",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Linear graphs rest on algebraic representation of equations."
+    },
+    {
+      "from": "qa.geometry.triangle_centres",
+      "to": "qa.geometry.congruence_similarity",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Centres and similarity share triangle geometry."
+    },
+    {
+      "from": "qa.geometry.circle",
+      "to": "qa.mensuration.cone",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Cone mensuration uses circle measures."
+    },
+    {
+      "from": "qa.geometry.circle",
+      "to": "qa.mensuration.cylinder",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Cylinder mensuration uses circle measures."
+    },
+    {
+      "from": "qa.geometry.circle",
+      "to": "qa.mensuration.sphere",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Sphere mensuration uses circle/radius measures."
+    },
+    {
+      "from": "qa.trig.ratios",
+      "to": "qa.trig.standard_identities",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Identities are stated in trigonometric ratios."
+    },
+    {
+      "from": "qa.trig.ratios",
+      "to": "qa.trig.complementary",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Complementary-angle relations are ratio identities."
+    },
+    {
+      "from": "qa.trig.ratios",
+      "to": "qa.trig.heights_distances",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Heights and distances apply trig ratios to triangles."
+    },
+    {
+      "from": "qa.data.tables_graphs",
+      "to": "qa.data.histogram",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "qa.data.tables_graphs",
+      "to": "qa.data.bar_diagram",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "qa.data.tables_graphs",
+      "to": "qa.data.pie_chart",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "qa.averages",
+      "to": "qa.central_tendency",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Mean is an average; 2022 T2 math lists central tendency explicitly."
+    },
+    {
+      "from": "qa.simple_probability",
+      "to": "st.probability_theory",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "T2 math 'simple probabilities' is a lighter cut of the Statistics probability heading."
+    },
+    {
+      "from": "st.collection_classification_presentation",
+      "to": "st.central_tendency",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Summaries are computed from collected and classified data."
+    },
+    {
+      "from": "st.central_tendency",
+      "to": "st.dispersion",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Dispersion is defined around a central value."
+    },
+    {
+      "from": "st.dispersion",
+      "to": "st.moments_skewness_kurtosis",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Skewness and kurtosis are higher-moment shape measures."
+    },
+    {
+      "from": "st.probability_theory",
+      "to": "st.random_variable_distributions",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Named distributions presuppose probability."
+    },
+    {
+      "from": "st.sampling_theory",
+      "to": "st.statistical_inference",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Inference uses sampling distributions."
+    },
+    {
+      "from": "st.correlation_regression",
+      "to": "st.time_series",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "gi.analogy",
+      "to": "gi.classification",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Both rest on discovering a shared property."
+    },
+    {
+      "from": "gi.series.number",
+      "to": "gi.arithmetical_reasoning",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "gi.space_visualization",
+      "to": "gi.pattern_folding",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "gi.space_visualization",
+      "to": "gi.embedded_figures",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "gi.coding_decoding",
+      "to": "gi.coding_decoding.letter_number",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "gi.statement_conclusion",
+      "to": "gi.syllogism",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "en.grammar",
+      "to": "en.error_spotting",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Error spotting tests grammar and usage."
+    },
+    {
+      "from": "en.grammar",
+      "to": "en.sentence_improvement",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "en.vocabulary",
+      "to": "en.synonyms",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "en.vocabulary",
+      "to": "en.antonyms",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "en.vocabulary",
+      "to": "en.one_word_substitution",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "en.vocabulary",
+      "to": "en.idioms_phrases",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "en.comprehension",
+      "to": "en.cloze",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "en.voice",
+      "to": "en.narration",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Both are sentence-transformation skills."
+    },
+    {
+      "from": "en.sentence_shuffling",
+      "to": "en.para_jumbles",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "ck.computer_basics",
+      "to": "ck.software_os_office",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "ck.internet_email",
+      "to": "ck.networking_cybersecurity",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "fe.financial_accounting",
+      "to": "fe.basic_accounting_concepts",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "fe.basic_economics",
+      "to": "fe.demand_supply",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "fe.basic_economics",
+      "to": "fe.production_cost",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "fe.demand_supply",
+      "to": "fe.market_forms",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "fe.indian_economy",
+      "to": "fe.national_income",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "fe.indian_economy",
+      "to": "fe.poverty_unemployment",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "fe.money_banking",
+      "to": "fe.monetary_fiscal_policy",
+      "type": "prerequisite",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "fe.monetary_fiscal_policy",
+      "to": "fe.budget_deficits",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "fe.budget_deficits",
+      "to": "fe.frbm",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "wr.essay",
+      "to": "en.writing_ability",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "wr.precis",
+      "to": "en.comprehension",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "wr.letter_application",
+      "to": "en.writing_ability",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "ga.polity",
+      "to": "ga.indian_constitution",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "ga.general_policy",
+      "to": "ga.polity",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": "Heading change in later notices; content overlaps."
+    },
+    {
+      "from": "ga.current_events",
+      "to": "ga.sports",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    },
+    {
+      "from": "ga.everyday_science",
+      "to": "ga.scientific_research",
+      "type": "related",
+      "origin": "expert-derived",
+      "source": null,
+      "note": ""
+    }
+  ]
+}

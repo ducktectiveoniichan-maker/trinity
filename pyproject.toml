@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "trinity-mcp"
+version = "0.1.0"
+description = "MCP server that gives any LLM SSC CGL ground truth: Bernoulli measures, Fermat routes, Fourier synthesises."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+build = ["numpy>=1.26", "scikit-learn>=1.4"]
+test = ["pytest>=8", "anyio>=4"]
+
+[project.scripts]
+trinity = "trinity.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/trinity"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/trinity", "build", "tests", "docs", "README.md", "pyproject.toml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "compiled_on": "2026-12-01",
+  "compiled_on_zone": "Asia/Calcutta",
+  "description": "Index of the fully linked CGL graph. Full node and edge records are in graph/nodes.jsonl and graph/edges.jsonl.",
+  "counts": {
+    "nodes": 4460,
+    "edges": 32662,
+    "nodes_by_type": {
+      "topic": 165,
+      "syllabus_era": 6,
+      "syllabus_version": 7,
+      "exam_cycle": 23,
+      "event": 97,
+      "paper_document": 232,
+      "question": 3930
+    },
+    "edges_by_type": {
+      "topic_in_era": 123,
+      "version_compares_era": 6,
+      "cycle_has_event": 96,
+      "cycle_uses_era": 20,
+      "event_affects_cycle": 89,
+      "question_has_topic": 3928,
+      "question_in_cycle": 3912,
+      "question_in_era": 3912,
+      "question_related_event": 19770,
+      "question_from_document": 742,
+      "topic_depends_on": 64
+    }
+  },
+  "id_prefixes": {
+    "topic:<topic_id>": "syllabus topic",
+    "q:<question id>": "question",
+    "meta-cgl-YYYY / meta-origin / meta-gap-*": "exam_meta cycle",
+    "evt-...": "system event",
+    "doc-...": "papers/index.csv document",
+    "era:<era_id>": "syllabus era",
+    "version:sylver-...": "syllabus_versions entry"
+  },
+  "join_keys": {
+    "questions.jsonl.topic_id": "syllabus.json.topics[].id",
+    "questions.jsonl.exam_meta_id": "exam_meta.jsonl.id",
+    "questions.jsonl.syllabus_era_id": "syllabus.json.eras[].era_id",
+    "questions.jsonl.source_doc_id": "papers/index.csv.doc_id",
+    "questions.jsonl.related_event_ids": "events.jsonl.id",
+    "exam_meta.jsonl.notable_events": "events.jsonl.id",
+    "topic_dependencies.json.edges.from/to": "syllabus.json.topics[].id"
+  }
+}

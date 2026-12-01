@@ -1,0 +1,2988 @@
+{
+  "schema_version": "1.0",
+  "title": "SSC CGL syllabus tree with stable topic IDs",
+  "compiled_on": "2026-12-01",
+  "compiled_on_zone": "Asia/Calcutta",
+  "id_scheme": "section.topic[.subtopic]",
+  "section_codes": {
+    "gi": "General Intelligence & Reasoning / Reasoning and General Intelligence",
+    "ga": "General Awareness",
+    "qa": "Numerical Aptitude / Quantitative Aptitude / Quantitative Abilities / Mathematical Abilities",
+    "en": "English Comprehension / English Language and Comprehension",
+    "ck": "Computer Knowledge / Proficiency",
+    "st": "Statistics",
+    "fe": "General Studies — Finance and Economics",
+    "wr": "Descriptive writing (Tier-III, 2016-2021)"
+  },
+  "topics": [
+    {
+      "id": "gi.analogy",
+      "name": "Analogies",
+      "section": "gi",
+      "official_labels": [
+        "analogies",
+        "Analogy"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.analogy.semantic",
+      "name": "Semantic Analogy",
+      "section": "gi",
+      "official_labels": [
+        "Semantic Analogy"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.analogy.symbolic",
+      "name": "Symbolic/Number Analogy",
+      "section": "gi",
+      "official_labels": [
+        "Symbolic/Number Analogy"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.analogy.figural",
+      "name": "Figural Analogy",
+      "section": "gi",
+      "official_labels": [
+        "Figural Analogy"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.similarities_differences",
+      "name": "Similarities and Differences",
+      "section": "gi",
+      "official_labels": [
+        "similarities and differences"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.classification",
+      "name": "Classification",
+      "section": "gi",
+      "official_labels": [
+        "figural classification",
+        "Classification"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.classification.semantic",
+      "name": "Semantic Classification",
+      "section": "gi",
+      "official_labels": [
+        "Semantic Classification"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.classification.symbolic",
+      "name": "Symbolic/Number Classification",
+      "section": "gi",
+      "official_labels": [
+        "Symbolic/Number Classification"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.classification.figural",
+      "name": "Figural Classification",
+      "section": "gi",
+      "official_labels": [
+        "Figural Classification"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.series",
+      "name": "Series",
+      "section": "gi",
+      "official_labels": [
+        "arithmetic number series",
+        "non-verbal series"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.series.semantic",
+      "name": "Semantic Series",
+      "section": "gi",
+      "official_labels": [
+        "Semantic Series"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.series.number",
+      "name": "Number Series",
+      "section": "gi",
+      "official_labels": [
+        "Number Series",
+        "arithmetic number series"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.series.figural",
+      "name": "Figural Series",
+      "section": "gi",
+      "official_labels": [
+        "Figural Series",
+        "non-verbal series"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.space_visualization",
+      "name": "Space Visualization",
+      "section": "gi",
+      "official_labels": [
+        "spatial visualization",
+        "space visualization",
+        "Space Visualization"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.space_orientation",
+      "name": "Space Orientation",
+      "section": "gi",
+      "official_labels": [
+        "spatial orientation",
+        "space orientation",
+        "Space Orientation"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.problem_solving",
+      "name": "Problem Solving",
+      "section": "gi",
+      "official_labels": [
+        "problem solving",
+        "Problem Solving"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.analysis",
+      "name": "Analysis",
+      "section": "gi",
+      "official_labels": [
+        "analysis"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.judgement",
+      "name": "Judgement",
+      "section": "gi",
+      "official_labels": [
+        "judgement",
+        "judgment"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.decision_making",
+      "name": "Decision Making",
+      "section": "gi",
+      "official_labels": [
+        "decision making"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.visual_memory",
+      "name": "Visual Memory",
+      "section": "gi",
+      "official_labels": [
+        "visual memory"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.discrimination",
+      "name": "Discrimination",
+      "section": "gi",
+      "official_labels": [
+        "discrimination"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.observation",
+      "name": "Observation",
+      "section": "gi",
+      "official_labels": [
+        "observation"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.relationship_concepts",
+      "name": "Relationship Concepts",
+      "section": "gi",
+      "official_labels": [
+        "relationship concepts"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.arithmetical_reasoning",
+      "name": "Arithmetical Reasoning",
+      "section": "gi",
+      "official_labels": [
+        "arithmetical reasoning"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.coding_decoding",
+      "name": "Coding and Decoding",
+      "section": "gi",
+      "official_labels": [
+        "coding and decoding",
+        "Coding & de-coding",
+        "Coding and de-coding"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.coding_decoding.letter_number",
+      "name": "Small & Capital letters/numbers coding, decoding and classification",
+      "section": "gi",
+      "official_labels": [
+        "Small & Capital letters/numbers coding, decoding and classification"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.coding_decoding.centre_codes",
+      "name": "Classification of centre codes/roll numbers",
+      "section": "gi",
+      "official_labels": [
+        "Classification of centre codes/roll numbers"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.statement_conclusion",
+      "name": "Statement Conclusion",
+      "section": "gi",
+      "official_labels": [
+        "statement conclusion"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.syllogism",
+      "name": "Syllogistic Reasoning",
+      "section": "gi",
+      "official_labels": [
+        "syllogistic reasoning"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.word_building",
+      "name": "Word Building",
+      "section": "gi",
+      "official_labels": [
+        "Word Building"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.numerical_operations",
+      "name": "Numerical Operations",
+      "section": "gi",
+      "official_labels": [
+        "Numerical Operations",
+        "Numerical operations"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.symbolic_operations",
+      "name": "Symbolic Operations",
+      "section": "gi",
+      "official_labels": [
+        "symbolic Operations",
+        "Symbolic operations"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.trends",
+      "name": "Trends",
+      "section": "gi",
+      "official_labels": [
+        "Trends"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.venn_diagrams",
+      "name": "Venn Diagrams",
+      "section": "gi",
+      "official_labels": [
+        "Venn Diagrams"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.drawing_inferences",
+      "name": "Drawing Inferences",
+      "section": "gi",
+      "official_labels": [
+        "Drawing inferences"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.pattern_folding",
+      "name": "Punched hole/pattern folding and unfolding",
+      "section": "gi",
+      "official_labels": [
+        "Punched hole/pattern –folding & un-folding",
+        "Punched hole/ pattern- folding& un-folding",
+        "Punched hole/ pattern-folding & unfolding"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.pattern_completion",
+      "name": "Figural Pattern folding and completion",
+      "section": "gi",
+      "official_labels": [
+        "Figural Pattern – folding and completion",
+        "Figural Pattern-folding and completion"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.indexing",
+      "name": "Indexing",
+      "section": "gi",
+      "official_labels": [
+        "Indexing"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.address_matching",
+      "name": "Address Matching",
+      "section": "gi",
+      "official_labels": [
+        "Address matching"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.date_city_matching",
+      "name": "Date & City Matching",
+      "section": "gi",
+      "official_labels": [
+        "Date & city matching"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.embedded_figures",
+      "name": "Embedded Figures",
+      "section": "gi",
+      "official_labels": [
+        "Embedded Figures",
+        "Embedded figures"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.critical_thinking",
+      "name": "Critical Thinking",
+      "section": "gi",
+      "official_labels": [
+        "Critical thinking",
+        "Critical Thinking"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.emotional_intelligence",
+      "name": "Emotional Intelligence",
+      "section": "gi",
+      "official_labels": [
+        "Emotional Intelligence"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.social_intelligence",
+      "name": "Social Intelligence",
+      "section": "gi",
+      "official_labels": [
+        "Social Intelligence"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "gi.other",
+      "name": "Other sub-topics, if any",
+      "section": "gi",
+      "official_labels": [
+        "Other sub-topics, if any"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "ga.environment_society",
+      "name": "General awareness of the environment and its application to society",
+      "section": "ga",
+      "official_labels": [
+        "General awareness of the environment and its application to society"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "ga.current_events",
+      "name": "Current events",
+      "section": "ga",
+      "official_labels": [
+        "current events"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "ga.everyday_science",
+      "name": "Everyday observations and experience in their scientific aspect",
+      "section": "ga",
+      "official_labels": [
+        "Everyday observations and experience in their scientific aspect"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "ga.history",
+      "name": "History",
+      "section": "ga",
+      "official_labels": [
+        "History"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "ga.culture",
+      "name": "Culture",
+      "section": "ga",
+      "official_labels": [
+        "Culture"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "ga.geography",
+      "name": "Geography",
+      "section": "ga",
+      "official_labels": [
+        "Geography"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "ga.economy",
+      "name": "Economic Scene",
+      "section": "ga",
+      "official_labels": [
+        "Economic Scene"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "ga.polity",
+      "name": "General Polity",
+      "section": "ga",
+      "official_labels": [
+        "General Polity"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "ga.general_policy",
+      "name": "General Policy",
+      "section": "ga",
+      "official_labels": [
+        "General Policy"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "ga.scientific_research",
+      "name": "Scientific Research",
+      "section": "ga",
+      "official_labels": [
+        "scientific Research",
+        "Scientific Research"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "ga.sports",
+      "name": "Sports",
+      "section": "ga",
+      "official_labels": [
+        "sports"
+      ],
+      "first_listed": "2010-notice",
+      "notes": "Named in the 2010 notice GA list; not a separate heading in later indicative syllabi (may still be asked under current events)."
+    },
+    {
+      "id": "ga.indian_constitution",
+      "name": "Indian Constitution",
+      "section": "ga",
+      "official_labels": [
+        "Indian Constitution"
+      ],
+      "first_listed": "2010-notice",
+      "notes": "Named in the 2010 notice GA list; later notices use General Policy / polity."
+    },
+    {
+      "id": "ga.neighbouring_countries",
+      "name": "India and its neighbouring countries",
+      "section": "ga",
+      "official_labels": [
+        "India and its neighbouring countries"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.number_system",
+      "name": "Number Systems",
+      "section": "qa",
+      "official_labels": [
+        "Number Systems",
+        "Number System"
+      ],
+      "first_listed": "2010-t2-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.whole_numbers",
+      "name": "Computation of Whole Numbers",
+      "section": "qa",
+      "official_labels": [
+        "whole numbers",
+        "Computation of Whole Number"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.decimals_fractions",
+      "name": "Decimals and Fractions",
+      "section": "qa",
+      "official_labels": [
+        "decimals",
+        "fractions",
+        "Decimal and Fractions"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.number_relationships",
+      "name": "Relationships between numbers",
+      "section": "qa",
+      "official_labels": [
+        "relationships between numbers",
+        "Relationship between numbers"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.fundamental_operations",
+      "name": "Fundamental arithmetical operations",
+      "section": "qa",
+      "official_labels": [
+        "Fundamental Arithmetical Operations"
+      ],
+      "first_listed": "2010-t2-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.percentage",
+      "name": "Percentage",
+      "section": "qa",
+      "official_labels": [
+        "Percentage",
+        "Percentages"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.ratio_proportion",
+      "name": "Ratio and Proportion",
+      "section": "qa",
+      "official_labels": [
+        "Ratio & Proportion",
+        "Ratio and Proportion"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.square_roots",
+      "name": "Square roots",
+      "section": "qa",
+      "official_labels": [
+        "Square roots"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.averages",
+      "name": "Averages",
+      "section": "qa",
+      "official_labels": [
+        "Averages",
+        "Average"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.interest",
+      "name": "Interest",
+      "section": "qa",
+      "official_labels": [
+        "Interest"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.interest.simple",
+      "name": "Simple Interest",
+      "section": "qa",
+      "official_labels": [
+        "Interest (Simple and Compound)",
+        "Simple"
+      ],
+      "first_listed": "2022-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.interest.compound",
+      "name": "Compound Interest",
+      "section": "qa",
+      "official_labels": [
+        "Compound"
+      ],
+      "first_listed": "2022-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.profit_loss",
+      "name": "Profit and Loss",
+      "section": "qa",
+      "official_labels": [
+        "Profit and Loss"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.discount",
+      "name": "Discount",
+      "section": "qa",
+      "official_labels": [
+        "Discount"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.partnership",
+      "name": "Partnership Business",
+      "section": "qa",
+      "official_labels": [
+        "Partnership Business"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.mixture_alligation",
+      "name": "Mixture and Alligation",
+      "section": "qa",
+      "official_labels": [
+        "Mixture and Alligation"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.time_distance",
+      "name": "Time and Distance",
+      "section": "qa",
+      "official_labels": [
+        "Time and distance",
+        "Time and Distance"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.time_work",
+      "name": "Time and Work",
+      "section": "qa",
+      "official_labels": [
+        "Time & Work",
+        "Time and work",
+        "Ratio and Time"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.algebra.identities",
+      "name": "Basic algebraic identities of School Algebra",
+      "section": "qa",
+      "official_labels": [
+        "Basic algebraic identities of School Algebra"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.algebra.surds",
+      "name": "Elementary surds",
+      "section": "qa",
+      "official_labels": [
+        "Elementary surds"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.algebra.graphs_linear",
+      "name": "Graphs of Linear Equations",
+      "section": "qa",
+      "official_labels": [
+        "Graphs of Linear Equations"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.geometry.triangle_centres",
+      "name": "Triangle and its various kinds of centres",
+      "section": "qa",
+      "official_labels": [
+        "Triangle and its various kinds of centres"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.geometry.congruence_similarity",
+      "name": "Congruence and similarity of triangles",
+      "section": "qa",
+      "official_labels": [
+        "Congruence and similarity of triangles"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.geometry.circle",
+      "name": "Circle (chords, tangents, angles subtended, common tangents)",
+      "section": "qa",
+      "official_labels": [
+        "Circle (chords, tangents, angles subtended, common tangents)"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.geometry.quadrilaterals",
+      "name": "Quadrilaterals",
+      "section": "qa",
+      "official_labels": [
+        "Quadrilaterals"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.geometry.polygons",
+      "name": "Regular Polygons",
+      "section": "qa",
+      "official_labels": [
+        "Regular Polygons"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.mensuration",
+      "name": "Mensuration (general)",
+      "section": "qa",
+      "official_labels": [
+        "Mensuration"
+      ],
+      "first_listed": "2010-t2-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.mensuration.triangle",
+      "name": "Mensuration of Triangle",
+      "section": "qa",
+      "official_labels": [
+        "Triangle"
+      ],
+      "first_listed": "2015-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.mensuration.prism",
+      "name": "Right Prism",
+      "section": "qa",
+      "official_labels": [
+        "Right Prism"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.mensuration.cone",
+      "name": "Right Circular Cone",
+      "section": "qa",
+      "official_labels": [
+        "Right Circular Cone"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.mensuration.cylinder",
+      "name": "Right Circular Cylinder",
+      "section": "qa",
+      "official_labels": [
+        "Right Circular Cylinder"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.mensuration.sphere",
+      "name": "Sphere",
+      "section": "qa",
+      "official_labels": [
+        "Sphere"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.mensuration.hemisphere",
+      "name": "Hemispheres",
+      "section": "qa",
+      "official_labels": [
+        "Hemispheres"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.mensuration.parallelepiped",
+      "name": "Rectangular Parallelepiped",
+      "section": "qa",
+      "official_labels": [
+        "Rectangular Parallelepiped"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.mensuration.pyramid",
+      "name": "Regular Right Pyramid with triangular or square base",
+      "section": "qa",
+      "official_labels": [
+        "Regular Right Pyramid with triangular or square base"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.trig.ratios",
+      "name": "Trigonometric ratio",
+      "section": "qa",
+      "official_labels": [
+        "Trigonometric ratio",
+        "Trigonometric ratios",
+        "Trigonometry"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.trig.degree_radian",
+      "name": "Degree and Radian Measures",
+      "section": "qa",
+      "official_labels": [
+        "Degree and Radian Measures"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.trig.standard_identities",
+      "name": "Standard Identities",
+      "section": "qa",
+      "official_labels": [
+        "Standard Identities",
+        "sin2θ + cos2θ=1"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.trig.complementary",
+      "name": "Complementary angles",
+      "section": "qa",
+      "official_labels": [
+        "Complementary angles"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.trig.heights_distances",
+      "name": "Heights and Distances",
+      "section": "qa",
+      "official_labels": [
+        "Heights and Distances",
+        "Height and distances"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.data.tables_graphs",
+      "name": "Use of Tables and Graphs",
+      "section": "qa",
+      "official_labels": [
+        "Use of Table and Graphs"
+      ],
+      "first_listed": "2010-t2-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.data.histogram",
+      "name": "Histogram",
+      "section": "qa",
+      "official_labels": [
+        "Histogram"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.data.frequency_polygon",
+      "name": "Frequency polygon",
+      "section": "qa",
+      "official_labels": [
+        "Frequency polygon"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.data.bar_diagram",
+      "name": "Bar diagram",
+      "section": "qa",
+      "official_labels": [
+        "Bar diagram",
+        "Bar-diagram"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.data.pie_chart",
+      "name": "Pie chart",
+      "section": "qa",
+      "official_labels": [
+        "Pie chart",
+        "Pie-chart"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "qa.central_tendency",
+      "name": "Measures of central tendency (mean, median, mode, standard deviation)",
+      "section": "qa",
+      "official_labels": [
+        "Measures of central tendency (mean, median, mode, standard deviation)"
+      ],
+      "first_listed": "2022-notice",
+      "notes": "Listed under Tier-II Mathematical Abilities in the 2022+ notices."
+    },
+    {
+      "id": "qa.simple_probability",
+      "name": "Calculation of simple probabilities",
+      "section": "qa",
+      "official_labels": [
+        "Calculation of simple probabilities"
+      ],
+      "first_listed": "2022-notice",
+      "notes": "Listed under Tier-II Mathematical Abilities in the 2022+ notices."
+    },
+    {
+      "id": "en.comprehension",
+      "name": "Comprehension / passages",
+      "section": "en",
+      "official_labels": [
+        "comprehension",
+        "passages",
+        "Comprehension Passage"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "en.writing_ability",
+      "name": "Writing ability",
+      "section": "en",
+      "official_labels": [
+        "writing ability"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "en.correct_english",
+      "name": "Ability to understand correct English",
+      "section": "en",
+      "official_labels": [
+        "Ability to understand correct English"
+      ],
+      "first_listed": "2010-notice",
+      "notes": null
+    },
+    {
+      "id": "en.error_spotting",
+      "name": "Error recognition / Spot the Error",
+      "section": "en",
+      "official_labels": [
+        "error recognition",
+        "Spot the Error"
+      ],
+      "first_listed": "2010-t2-notice",
+      "notes": null
+    },
+    {
+      "id": "en.fill_blanks",
+      "name": "Fill in the blanks",
+      "section": "en",
+      "official_labels": [
+        "fill in the blanks",
+        "Fill in the Blanks"
+      ],
+      "first_listed": "2010-t2-notice",
+      "notes": null
+    },
+    {
+      "id": "en.vocabulary",
+      "name": "Vocabulary",
+      "section": "en",
+      "official_labels": [
+        "Vocabulary"
+      ],
+      "first_listed": "2010-t2-notice",
+      "notes": null
+    },
+    {
+      "id": "en.spellings",
+      "name": "Spellings / detecting mis-spelt words",
+      "section": "en",
+      "official_labels": [
+        "Spellings",
+        "Detecting mis-spelt words"
+      ],
+      "first_listed": "2010-t2-notice",
+      "notes": null
+    },
+    {
+      "id": "en.grammar",
+      "name": "Grammar",
+      "section": "en",
+      "official_labels": [
+        "Grammar"
+      ],
+      "first_listed": "2010-t2-notice",
+      "notes": null
+    },
+    {
+      "id": "en.sentence_structure",
+      "name": "Sentence Structure",
+      "section": "en",
+      "official_labels": [
+        "Sentence Structure"
+      ],
+      "first_listed": "2010-t2-notice",
+      "notes": null
+    },
+    {
+      "id": "en.synonyms",
+      "name": "Synonyms",
+      "section": "en",
+      "official_labels": [
+        "Synonyms",
+        "Synonyms/ Homonyms"
+      ],
+      "first_listed": "2010-t2-notice",
+      "notes": null
+    },
+    {
+      "id": "en.antonyms",
+      "name": "Antonyms",
+      "section": "en",
+      "official_labels": [
+        "Antonyms"
+      ],
+      "first_listed": "2010-t2-notice",
+      "notes": null
+    },
+    {
+      "id": "en.homonyms",
+      "name": "Homonyms",
+      "section": "en",
+      "official_labels": [
+        "Homonyms"
+      ],
+      "first_listed": "2022-notice",
+      "notes": null
+    },
+    {
+      "id": "en.sentence_completion",
+      "name": "Sentence Completion",
+      "section": "en",
+      "official_labels": [
+        "Sentence Completion"
+      ],
+      "first_listed": "2010-t2-notice",
+      "notes": null
+    },
+    {
+      "id": "en.idioms_phrases",
+      "name": "Phrases and Idiomatic use of Words",
+      "section": "en",
+      "official_labels": [
+        "Phrases and Idiomatic use of Words",
+        "Idioms & Phrases"
+      ],
+      "first_listed": "2010-t2-notice",
+      "notes": null
+    },
+    {
+      "id": "en.one_word_substitution",
+      "name": "One word substitution",
+      "section": "en",
+      "official_labels": [
+        "One word substitution"
+      ],
+      "first_listed": "2022-notice",
+      "notes": null
+    },
+    {
+      "id": "en.sentence_improvement",
+      "name": "Improvement of Sentences",
+      "section": "en",
+      "official_labels": [
+        "Improvement of Sentences"
+      ],
+      "first_listed": "2022-notice",
+      "notes": null
+    },
+    {
+      "id": "en.voice",
+      "name": "Active/Passive Voice of Verbs",
+      "section": "en",
+      "official_labels": [
+        "Active/Passive Voice of Verbs"
+      ],
+      "first_listed": "2022-notice",
+      "notes": null
+    },
+    {
+      "id": "en.narration",
+      "name": "Direct/Indirect narration",
+      "section": "en",
+      "official_labels": [
+        "Direct/Indirect narration"
+      ],
+      "first_listed": "2022-notice",
+      "notes": null
+    },
+    {
+      "id": "en.sentence_shuffling",
+      "name": "Shuffling of Sentence parts",
+      "section": "en",
+      "official_labels": [
+        "Shuffling of Sentence parts"
+      ],
+      "first_listed": "2022-notice",
+      "notes": null
+    },
+    {
+      "id": "en.para_jumbles",
+      "name": "Shuffling of Sentences in a passage",
+      "section": "en",
+      "official_labels": [
+        "Shuffling of Sentences in a passage"
+      ],
+      "first_listed": "2022-notice",
+      "notes": null
+    },
+    {
+      "id": "en.cloze",
+      "name": "Cloze Passage",
+      "section": "en",
+      "official_labels": [
+        "Cloze Passage"
+      ],
+      "first_listed": "2022-notice",
+      "notes": null
+    },
+    {
+      "id": "en.correct_usage",
+      "name": "Correct usage of synonyms, antonyms and sentence structure",
+      "section": "en",
+      "official_labels": [
+        "Correct usage of synonyms, antonyms and sentence structure"
+      ],
+      "first_listed": "2022-notice",
+      "notes": null
+    },
+    {
+      "id": "ck.computer_basics",
+      "name": "Computer Basics",
+      "section": "ck",
+      "official_labels": [
+        "Computer Basics",
+        "Organization of a computer",
+        "CPU",
+        "Windows Explorer"
+      ],
+      "first_listed": "2022-notice",
+      "notes": null
+    },
+    {
+      "id": "ck.software_os_office",
+      "name": "Software (Windows OS and MS Office basics)",
+      "section": "ck",
+      "official_labels": [
+        "Software",
+        "Windows Operating system"
+      ],
+      "first_listed": "2022-notice",
+      "notes": null
+    },
+    {
+      "id": "ck.internet_email",
+      "name": "Working with Internet and e-mails",
+      "section": "ck",
+      "official_labels": [
+        "Web Browsing",
+        "e-mails"
+      ],
+      "first_listed": "2022-notice",
+      "notes": null
+    },
+    {
+      "id": "ck.networking_cybersecurity",
+      "name": "Basics of networking and cyber security",
+      "section": "ck",
+      "official_labels": [
+        "networking and cyber security"
+      ],
+      "first_listed": "2022-notice",
+      "notes": null
+    },
+    {
+      "id": "st.collection_classification_presentation",
+      "name": "Collection, Classification and Presentation of Statistical Data",
+      "section": "st",
+      "official_labels": [
+        "Collection, Classification and Presentation of Statistical Data"
+      ],
+      "first_listed": "2010-t2-notice",
+      "notes": null
+    },
+    {
+      "id": "st.central_tendency",
+      "name": "Measures of Central Tendency",
+      "section": "st",
+      "official_labels": [
+        "Measures of Central Tendency"
+      ],
+      "first_listed": "2010-t2-notice",
+      "notes": null
+    },
+    {
+      "id": "st.dispersion",
+      "name": "Measures of Dispersion",
+      "section": "st",
+      "official_labels": [
+        "Measures of Dispersion"
+      ],
+      "first_listed": "2010-t2-notice",
+      "notes": null
+    },
+    {
+      "id": "st.moments_skewness_kurtosis",
+      "name": "Moments, Skewness and Kurtosis",
+      "section": "st",
+      "official_labels": [
+        "Moments, Skewness and Kurtosis"
+      ],
+      "first_listed": "2022-notice",
+      "notes": null
+    },
+    {
+      "id": "st.correlation_regression",
+      "name": "Correlation and Regression",
+      "section": "st",
+      "official_labels": [
+        "correlation coefficient",
+        "linear regression analysis",
+        "Correlation and Regression"
+      ],
+      "first_listed": "2010-t2-notice",
+      "notes": null
+    },
+    {
+      "id": "st.probability_theory",
+      "name": "Probability Theory",
+      "section": "st",
+      "official_labels": [
+        "Probability"
+      ],
+      "first_listed": "2010-t2-notice",
+      "notes": null
+    },
+    {
+      "id": "st.random_variable_distributions",
+      "name": "Random Variable and Probability Distributions",
+      "section": "st",
+      "official_labels": [
+        "Binomial, Poisson, Normal, Exponential",
+        "Probability Distributions"
+      ],
+      "first_listed": "2010-t2-notice",
+      "notes": null
+    },
+    {
+      "id": "st.sampling_theory",
+      "name": "Sampling Theory",
+      "section": "st",
+      "official_labels": [
+        "random sample",
+        "Sampling Theory"
+      ],
+      "first_listed": "2010-t2-notice",
+      "notes": null
+    },
+    {
+      "id": "st.statistical_inference",
+      "name": "Statistical Inference",
+      "section": "st",
+      "official_labels": [
+        "estimation of confidence",
+        "Point estimation and interval"
+      ],
+      "first_listed": "2010-t2-notice",
+      "notes": null
+    },
+    {
+      "id": "st.anova",
+      "name": "Analysis of Variance",
+      "section": "st",
+      "official_labels": [
+        "Analysis of Variance"
+      ],
+      "first_listed": "2022-notice",
+      "notes": null
+    },
+    {
+      "id": "st.time_series",
+      "name": "Time Series Analysis",
+      "section": "st",
+      "official_labels": [
+        "Time Series Analysis"
+      ],
+      "first_listed": "2022-notice",
+      "notes": null
+    },
+    {
+      "id": "st.index_numbers",
+      "name": "Index Numbers",
+      "section": "st",
+      "official_labels": [
+        "Index Numbers"
+      ],
+      "first_listed": "2022-notice",
+      "notes": null
+    },
+    {
+      "id": "fe.financial_accounting",
+      "name": "Financial Accounting",
+      "section": "fe",
+      "official_labels": [
+        "Financial Accounting"
+      ],
+      "first_listed": "2016-notice",
+      "notes": null
+    },
+    {
+      "id": "fe.basic_accounting_concepts",
+      "name": "Basic concepts of accounting",
+      "section": "fe",
+      "official_labels": [
+        "Basic concepts of accounting"
+      ],
+      "first_listed": "2016-notice",
+      "notes": null
+    },
+    {
+      "id": "fe.cag",
+      "name": "Comptroller & Auditor General of India",
+      "section": "fe",
+      "official_labels": [
+        "Comptroller & Auditor General of India"
+      ],
+      "first_listed": "2016-notice",
+      "notes": null
+    },
+    {
+      "id": "fe.finance_commission",
+      "name": "Finance Commission — Role and functions",
+      "section": "fe",
+      "official_labels": [
+        "Finance Commission — Role and functions"
+      ],
+      "first_listed": "2016-notice",
+      "notes": null
+    },
+    {
+      "id": "fe.basic_economics",
+      "name": "Basic Concept of Economics",
+      "section": "fe",
+      "official_labels": [
+        "Basic Concept of Economics"
+      ],
+      "first_listed": "2016-notice",
+      "notes": null
+    },
+    {
+      "id": "fe.demand_supply",
+      "name": "Theory of Demand and Supply",
+      "section": "fe",
+      "official_labels": [
+        "Theory of Demand and Supply"
+      ],
+      "first_listed": "2016-notice",
+      "notes": null
+    },
+    {
+      "id": "fe.production_cost",
+      "name": "Theory of Production and cost",
+      "section": "fe",
+      "official_labels": [
+        "Theory of Production and cost"
+      ],
+      "first_listed": "2016-notice",
+      "notes": null
+    },
+    {
+      "id": "fe.market_forms",
+      "name": "Forms of Market and price determination",
+      "section": "fe",
+      "official_labels": [
+        "Forms of Market and price determination"
+      ],
+      "first_listed": "2016-notice",
+      "notes": null
+    },
+    {
+      "id": "fe.indian_economy",
+      "name": "Indian Economy (nature and role of different sectors)",
+      "section": "fe",
+      "official_labels": [
+        "Indian Economy (nature and role of different sectors)"
+      ],
+      "first_listed": "2016-notice",
+      "notes": null
+    },
+    {
+      "id": "fe.national_income",
+      "name": "National Income of India",
+      "section": "fe",
+      "official_labels": [
+        "National Income of India"
+      ],
+      "first_listed": "2016-notice",
+      "notes": null
+    },
+    {
+      "id": "fe.population",
+      "name": "Population",
+      "section": "fe",
+      "official_labels": [
+        "Population"
+      ],
+      "first_listed": "2016-notice",
+      "notes": null
+    },
+    {
+      "id": "fe.poverty_unemployment",
+      "name": "Poverty and unemployment",
+      "section": "fe",
+      "official_labels": [
+        "Poverty and unemployment"
+      ],
+      "first_listed": "2016-notice",
+      "notes": null
+    },
+    {
+      "id": "fe.infrastructure",
+      "name": "Infrastructure — Energy, Transportation, Communication",
+      "section": "fe",
+      "official_labels": [
+        "Infrastructure — Energy, Transportation, Communication"
+      ],
+      "first_listed": "2016-notice",
+      "notes": null
+    },
+    {
+      "id": "fe.economic_reforms",
+      "name": "Economic Reforms in India",
+      "section": "fe",
+      "official_labels": [
+        "Economic Reforms in India"
+      ],
+      "first_listed": "2016-notice",
+      "notes": null
+    },
+    {
+      "id": "fe.money_banking",
+      "name": "Money and Banking",
+      "section": "fe",
+      "official_labels": [
+        "Money and Banking"
+      ],
+      "first_listed": "2016-notice",
+      "notes": null
+    },
+    {
+      "id": "fe.monetary_fiscal_policy",
+      "name": "Monetary / Fiscal policy",
+      "section": "fe",
+      "official_labels": [
+        "Monetary / Fiscal policy"
+      ],
+      "first_listed": "2016-notice",
+      "notes": null
+    },
+    {
+      "id": "fe.budget_deficits",
+      "name": "Budget and Fiscal deficits and Balance of payments",
+      "section": "fe",
+      "official_labels": [
+        "Budget and Fiscal deficits and Balance of payments"
+      ],
+      "first_listed": "2016-notice",
+      "notes": null
+    },
+    {
+      "id": "fe.frbm",
+      "name": "Fiscal Responsibility and Budget Management",
+      "section": "fe",
+      "official_labels": [
+        "Fiscal Responsibility and Budget Management"
+      ],
+      "first_listed": "2016-notice",
+      "notes": null
+    },
+    {
+      "id": "fe.it_governance",
+      "name": "Role of Information Technology in Governance",
+      "section": "fe",
+      "official_labels": [
+        "Role of Information Technology in Governance"
+      ],
+      "first_listed": "2016-notice",
+      "notes": null
+    },
+    {
+      "id": "wr.essay",
+      "name": "Essay",
+      "section": "wr",
+      "official_labels": [
+        "Essay"
+      ],
+      "first_listed": "2016-revised-scheme",
+      "notes": null
+    },
+    {
+      "id": "wr.precis",
+      "name": "Précis",
+      "section": "wr",
+      "official_labels": [
+        "Précis"
+      ],
+      "first_listed": "2016-revised-scheme",
+      "notes": null
+    },
+    {
+      "id": "wr.letter_application",
+      "name": "Letter / Application",
+      "section": "wr",
+      "official_labels": [
+        "Letter / Application"
+      ],
+      "first_listed": "2016-revised-scheme",
+      "notes": null
+    }
+  ],
+  "eras": [
+    {
+      "era_id": "pre-2010-prelim-main",
+      "years": [
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009
+      ],
+      "label": "Combined Graduate Level (Preliminary) and (Main), before the 2010 revised format",
+      "sources": [
+        {
+          "label": "DoPT / CSS Recruitment official page: SSC exams for Assistants from 1988; three-tier CGL since 1999",
+          "url": "https://doptcs.nic.in/",
+          "confidence": "official_web"
+        },
+        {
+          "label": "SSC Annual Report 2007-08",
+          "local": "papers/text/annual-reports/Annual_Report_2007-08_English.txt",
+          "confidence": "official_pdf"
+        },
+        {
+          "label": "SSC Annual Report 2008-09",
+          "local": "papers/text/annual-reports/Annual_Report_2008-09_English.txt",
+          "confidence": "official_pdf"
+        },
+        {
+          "label": "SSC Annual Report 2009-10",
+          "local": "papers/text/annual-reports/Annual_Report_2009-10_English.txt",
+          "confidence": "official_pdf"
+        }
+      ],
+      "notes": "DoPT official CSS recruitment text: Assistants recruited through SSC examinations from 1988, and through a three-tier All India Level Combined Graduate Level Examination since 1999. Official annual reports attest CGL 2005, CGL (Main) 2006, and CGL (Preliminary) 2008 / (Main) 2008. AR 2007-08 also records that CPO (Sub-Inspectors) was delinked from CGL, and that a three-tier Combined Preliminary and Main examination for Graduate Level posts had been introduced (date of that introduction not pinned in the recovered pages beyond the 1999 DoPT formulation). A full official topic list for 1999-2009 was not recovered; the tree below is empty rather than guessed.",
+      "tree": []
+    },
+    {
+      "era_id": "2010-2014-omr-revised",
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "label": "Revised three-tier OMR CGL (from 2010); interviews / skill tests at Tier-III",
+      "sources": [
+        {
+          "label": "CGL 2010 official notice (F.No 3/16/2009-P&P)",
+          "local": "papers/official/notice-known/2010/cgle2010_NOTICE.pdf",
+          "confidence": "official_wayback"
+        },
+        {
+          "label": "SSC Annual Report 2009-10",
+          "local": "papers/text/annual-reports/Annual_Report_2009-10_English.txt",
+          "confidence": "official_pdf"
+        }
+      ],
+      "notes": "AR 2009-10 §3.6: CGL 2010 was the first examination in the revised format and for online submission of applications. Tier-I four parts × 50 Q / 50 marks, 2 hours. Tier-II Paper-I officially titled Arithmetic Ability.",
+      "tree": [
+        {
+          "tier": "tier-1",
+          "papers": [
+            {
+              "paper": "tier-1",
+              "sections": [
+                {
+                  "section_id": "gi",
+                  "name": "General Intelligence & Reasoning",
+                  "topics": [
+                    {
+                      "id": "gi.analogy",
+                      "name": "Analogies",
+                      "children": [
+                        {
+                          "id": "gi.analogy.semantic",
+                          "name": "Semantic Analogy"
+                        },
+                        {
+                          "id": "gi.analogy.symbolic",
+                          "name": "Symbolic/Number Analogy"
+                        },
+                        {
+                          "id": "gi.analogy.figural",
+                          "name": "Figural Analogy"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "gi.similarities_differences",
+                      "name": "Similarities and Differences"
+                    },
+                    {
+                      "id": "gi.space_visualization",
+                      "name": "Space Visualization"
+                    },
+                    {
+                      "id": "gi.space_orientation",
+                      "name": "Space Orientation"
+                    },
+                    {
+                      "id": "gi.problem_solving",
+                      "name": "Problem Solving"
+                    },
+                    {
+                      "id": "gi.analysis",
+                      "name": "Analysis"
+                    },
+                    {
+                      "id": "gi.judgement",
+                      "name": "Judgement"
+                    },
+                    {
+                      "id": "gi.decision_making",
+                      "name": "Decision Making"
+                    },
+                    {
+                      "id": "gi.visual_memory",
+                      "name": "Visual Memory"
+                    },
+                    {
+                      "id": "gi.discrimination",
+                      "name": "Discrimination"
+                    },
+                    {
+                      "id": "gi.observation",
+                      "name": "Observation"
+                    },
+                    {
+                      "id": "gi.relationship_concepts",
+                      "name": "Relationship Concepts"
+                    },
+                    {
+                      "id": "gi.arithmetical_reasoning",
+                      "name": "Arithmetical Reasoning"
+                    },
+                    {
+                      "id": "gi.classification",
+                      "name": "Classification",
+                      "children": [
+                        {
+                          "id": "gi.classification.semantic",
+                          "name": "Semantic Classification"
+                        },
+                        {
+                          "id": "gi.classification.symbolic",
+                          "name": "Symbolic/Number Classification"
+                        },
+                        {
+                          "id": "gi.classification.figural",
+                          "name": "Figural Classification"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "gi.series",
+                      "name": "Series",
+                      "children": [
+                        {
+                          "id": "gi.series.semantic",
+                          "name": "Semantic Series"
+                        },
+                        {
+                          "id": "gi.series.number",
+                          "name": "Number Series"
+                        },
+                        {
+                          "id": "gi.series.figural",
+                          "name": "Figural Series"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "gi.coding_decoding",
+                      "name": "Coding and Decoding",
+                      "children": [
+                        {
+                          "id": "gi.coding_decoding.letter_number",
+                          "name": "Small & Capital letters/numbers coding, decoding and classification"
+                        },
+                        {
+                          "id": "gi.coding_decoding.centre_codes",
+                          "name": "Classification of centre codes/roll numbers"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "gi.statement_conclusion",
+                      "name": "Statement Conclusion"
+                    },
+                    {
+                      "id": "gi.syllogism",
+                      "name": "Syllogistic Reasoning"
+                    }
+                  ]
+                },
+                {
+                  "section_id": "ga",
+                  "name": "General Awareness",
+                  "topics": []
+                },
+                {
+                  "section_id": "qa",
+                  "name": "Numerical Aptitude",
+                  "topics": []
+                },
+                {
+                  "section_id": "en",
+                  "name": "English Comprehension",
+                  "topics": [
+                    {
+                      "id": "en.comprehension",
+                      "name": "Comprehension / passages"
+                    },
+                    {
+                      "id": "en.writing_ability",
+                      "name": "Writing ability"
+                    },
+                    {
+                      "id": "en.correct_english",
+                      "name": "Ability to understand correct English"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tier": "tier-2",
+          "papers": [
+            {
+              "paper": "paper-i",
+              "sections": [
+                {
+                  "section_id": "qa",
+                  "name": "Arithmetic Ability",
+                  "topics": [
+                    {
+                      "id": "qa.number_system",
+                      "name": "Number Systems"
+                    },
+                    {
+                      "id": "qa.whole_numbers",
+                      "name": "Computation of Whole Numbers"
+                    },
+                    {
+                      "id": "qa.decimals_fractions",
+                      "name": "Decimals and Fractions"
+                    },
+                    {
+                      "id": "qa.number_relationships",
+                      "name": "Relationships between numbers"
+                    },
+                    {
+                      "id": "qa.fundamental_operations",
+                      "name": "Fundamental arithmetical operations"
+                    },
+                    {
+                      "id": "qa.percentage",
+                      "name": "Percentage"
+                    },
+                    {
+                      "id": "qa.ratio_proportion",
+                      "name": "Ratio and Proportion"
+                    },
+                    {
+                      "id": "qa.averages",
+                      "name": "Averages"
+                    },
+                    {
+                      "id": "qa.interest",
+                      "name": "Interest",
+                      "children": [
+                        {
+                          "id": "qa.interest.simple",
+                          "name": "Simple Interest"
+                        },
+                        {
+                          "id": "qa.interest.compound",
+                          "name": "Compound Interest"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "qa.profit_loss",
+                      "name": "Profit and Loss"
+                    },
+                    {
+                      "id": "qa.discount",
+                      "name": "Discount"
+                    },
+                    {
+                      "id": "qa.data.tables_graphs",
+                      "name": "Use of Tables and Graphs"
+                    },
+                    {
+                      "id": "qa.mensuration",
+                      "name": "Mensuration (general)",
+                      "children": [
+                        {
+                          "id": "qa.mensuration.triangle",
+                          "name": "Mensuration of Triangle"
+                        },
+                        {
+                          "id": "qa.mensuration.prism",
+                          "name": "Right Prism"
+                        },
+                        {
+                          "id": "qa.mensuration.cone",
+                          "name": "Right Circular Cone"
+                        },
+                        {
+                          "id": "qa.mensuration.cylinder",
+                          "name": "Right Circular Cylinder"
+                        },
+                        {
+                          "id": "qa.mensuration.sphere",
+                          "name": "Sphere"
+                        },
+                        {
+                          "id": "qa.mensuration.hemisphere",
+                          "name": "Hemispheres"
+                        },
+                        {
+                          "id": "qa.mensuration.parallelepiped",
+                          "name": "Rectangular Parallelepiped"
+                        },
+                        {
+                          "id": "qa.mensuration.pyramid",
+                          "name": "Regular Right Pyramid with triangular or square base"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "qa.time_distance",
+                      "name": "Time and Distance"
+                    },
+                    {
+                      "id": "qa.time_work",
+                      "name": "Time and Work"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paper": "paper-ii",
+              "sections": [
+                {
+                  "section_id": "en",
+                  "name": "English Language & Comprehension",
+                  "topics": [
+                    {
+                      "id": "en.error_spotting",
+                      "name": "Error recognition / Spot the Error"
+                    },
+                    {
+                      "id": "en.fill_blanks",
+                      "name": "Fill in the blanks"
+                    },
+                    {
+                      "id": "en.vocabulary",
+                      "name": "Vocabulary"
+                    },
+                    {
+                      "id": "en.spellings",
+                      "name": "Spellings / detecting mis-spelt words"
+                    },
+                    {
+                      "id": "en.grammar",
+                      "name": "Grammar"
+                    },
+                    {
+                      "id": "en.sentence_structure",
+                      "name": "Sentence Structure"
+                    },
+                    {
+                      "id": "en.synonyms",
+                      "name": "Synonyms"
+                    },
+                    {
+                      "id": "en.antonyms",
+                      "name": "Antonyms"
+                    },
+                    {
+                      "id": "en.sentence_completion",
+                      "name": "Sentence Completion"
+                    },
+                    {
+                      "id": "en.idioms_phrases",
+                      "name": "Phrases and Idiomatic use of Words"
+                    },
+                    {
+                      "id": "en.comprehension",
+                      "name": "Comprehension / passages"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paper": "paper-iii",
+              "sections": [
+                {
+                  "section_id": "st",
+                  "name": "Statistics (and allied Commerce/Mathematics/Economics headings for Investigator Grade-II / Compiler)",
+                  "topics": [
+                    {
+                      "id": "st.probability_theory",
+                      "name": "Probability Theory"
+                    },
+                    {
+                      "id": "st.random_variable_distributions",
+                      "name": "Random Variable and Probability Distributions"
+                    },
+                    {
+                      "id": "st.collection_classification_presentation",
+                      "name": "Collection, Classification and Presentation of Statistical Data"
+                    },
+                    {
+                      "id": "st.central_tendency",
+                      "name": "Measures of Central Tendency"
+                    },
+                    {
+                      "id": "st.dispersion",
+                      "name": "Measures of Dispersion"
+                    },
+                    {
+                      "id": "st.correlation_regression",
+                      "name": "Correlation and Regression"
+                    },
+                    {
+                      "id": "st.sampling_theory",
+                      "name": "Sampling Theory"
+                    },
+                    {
+                      "id": "st.statistical_inference",
+                      "name": "Statistical Inference"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "era_id": "2015-omr",
+      "years": [
+        2015
+      ],
+      "label": "Last primarily OMR cycle with the detailed GI subtopic list and Quantitative Aptitude heading",
+      "sources": [
+        {
+          "label": "CGL 2015 official notice (sscportal-hosted copy)",
+          "local": "papers/official/notice-mirrors/2015/SSC-CGL-2015-Notification_sscportal_copy.pdf",
+          "confidence": "official_mirror"
+        }
+      ],
+      "notes": "2015 official notice lists Semantic/Symbolic/Figural GI subtopics, Emotional Intelligence, Social Intelligence, etc. Section C is named Quantitative Aptitude (not Numerical Aptitude). Interviews still in the scheme.",
+      "tree": [
+        {
+          "tier": "tier-1",
+          "papers": [
+            {
+              "paper": "tier-1",
+              "sections": [
+                {
+                  "section_id": "gi",
+                  "name": "General Intelligence & Reasoning",
+                  "topics": []
+                },
+                {
+                  "section_id": "ga",
+                  "name": "General Awareness",
+                  "topics": []
+                },
+                {
+                  "section_id": "qa",
+                  "name": "Quantitative Aptitude",
+                  "topics": []
+                },
+                {
+                  "section_id": "en",
+                  "name": "English Comprehension",
+                  "topics": [
+                    {
+                      "id": "en.comprehension",
+                      "name": "Comprehension / passages"
+                    },
+                    {
+                      "id": "en.writing_ability",
+                      "name": "Writing ability"
+                    },
+                    {
+                      "id": "en.correct_english",
+                      "name": "Ability to understand correct English"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tier": "tier-2",
+          "papers": [
+            {
+              "paper": "paper-i",
+              "sections": [
+                {
+                  "section_id": "qa",
+                  "name": "Quantitative Abilities",
+                  "topics": []
+                }
+              ]
+            },
+            {
+              "paper": "paper-ii",
+              "sections": [
+                {
+                  "section_id": "en",
+                  "name": "English Language & Comprehension",
+                  "topics": [
+                    {
+                      "id": "en.error_spotting",
+                      "name": "Error recognition / Spot the Error"
+                    },
+                    {
+                      "id": "en.fill_blanks",
+                      "name": "Fill in the blanks"
+                    },
+                    {
+                      "id": "en.vocabulary",
+                      "name": "Vocabulary"
+                    },
+                    {
+                      "id": "en.spellings",
+                      "name": "Spellings / detecting mis-spelt words"
+                    },
+                    {
+                      "id": "en.grammar",
+                      "name": "Grammar"
+                    },
+                    {
+                      "id": "en.sentence_structure",
+                      "name": "Sentence Structure"
+                    },
+                    {
+                      "id": "en.synonyms",
+                      "name": "Synonyms"
+                    },
+                    {
+                      "id": "en.antonyms",
+                      "name": "Antonyms"
+                    },
+                    {
+                      "id": "en.sentence_completion",
+                      "name": "Sentence Completion"
+                    },
+                    {
+                      "id": "en.idioms_phrases",
+                      "name": "Phrases and Idiomatic use of Words"
+                    },
+                    {
+                      "id": "en.comprehension",
+                      "name": "Comprehension / passages"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paper": "paper-iii",
+              "sections": [
+                {
+                  "section_id": "st",
+                  "name": "Statistics",
+                  "topics": [
+                    {
+                      "id": "st.probability_theory",
+                      "name": "Probability Theory"
+                    },
+                    {
+                      "id": "st.random_variable_distributions",
+                      "name": "Random Variable and Probability Distributions"
+                    },
+                    {
+                      "id": "st.collection_classification_presentation",
+                      "name": "Collection, Classification and Presentation of Statistical Data"
+                    },
+                    {
+                      "id": "st.central_tendency",
+                      "name": "Measures of Central Tendency"
+                    },
+                    {
+                      "id": "st.dispersion",
+                      "name": "Measures of Dispersion"
+                    },
+                    {
+                      "id": "st.correlation_regression",
+                      "name": "Correlation and Regression"
+                    },
+                    {
+                      "id": "st.sampling_theory",
+                      "name": "Sampling Theory"
+                    },
+                    {
+                      "id": "st.statistical_inference",
+                      "name": "Statistical Inference"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "era_id": "2016-2021-cbt-descriptive",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "label": "CBT Tier-I/II, interviews dropped, descriptive Tier-III (from 1 July 2016 scheme)",
+      "sources": [
+        {
+          "label": "CGL 2016 official notice (original; later superseded in part)",
+          "local": "papers/official/notice-mirrors/2016/SSC-CGL-2016-Notification_sscportal_copy.pdf",
+          "confidence": "official_mirror"
+        },
+        {
+          "label": "CGL 2019 official notice",
+          "local": "papers/official/notice-known/2019/notice_CGLE_22102019.pdf",
+          "confidence": "official_pdf"
+        },
+        {
+          "label": "SSC Annual Report 2016-17",
+          "local": "papers/text/annual-reports/Annual_Report_2016-17_English.txt",
+          "confidence": "official_pdf"
+        },
+        {
+          "label": "SSC Notice 1-1/2018-P&P-I dated 07-02-2019 (normalisation formula)",
+          "confidence": "official_pdf"
+        }
+      ],
+      "notes": "July 2016 revision: Tier-I 100 questions / 200 marks / 75 minutes (later 60 minutes by the 2019 official notice; 2017-18 notices not recovered so the exact year of 75→60 is unpinned). Negative marking 0.50 in Tier-I. Finance & Economics paper for AAO is in this era's notices. Computer Knowledge is not yet a Tier-II module.",
+      "tree": [
+        {
+          "tier": "tier-1",
+          "papers": [
+            {
+              "paper": "tier-1",
+              "sections": [
+                {
+                  "section_id": "gi",
+                  "name": "General Intelligence & Reasoning",
+                  "topics": []
+                },
+                {
+                  "section_id": "ga",
+                  "name": "General Awareness",
+                  "topics": []
+                },
+                {
+                  "section_id": "qa",
+                  "name": "Quantitative Aptitude",
+                  "topics": []
+                },
+                {
+                  "section_id": "en",
+                  "name": "English Comprehension",
+                  "topics": [
+                    {
+                      "id": "en.comprehension",
+                      "name": "Comprehension / passages"
+                    },
+                    {
+                      "id": "en.writing_ability",
+                      "name": "Writing ability"
+                    },
+                    {
+                      "id": "en.correct_english",
+                      "name": "Ability to understand correct English"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tier": "tier-2",
+          "papers": [
+            {
+              "paper": "paper-i",
+              "sections": [
+                {
+                  "section_id": "qa",
+                  "name": "Quantitative Abilities",
+                  "topics": []
+                }
+              ]
+            },
+            {
+              "paper": "paper-ii",
+              "sections": [
+                {
+                  "section_id": "en",
+                  "name": "English Language & Comprehension",
+                  "topics": [
+                    {
+                      "id": "en.error_spotting",
+                      "name": "Error recognition / Spot the Error"
+                    },
+                    {
+                      "id": "en.fill_blanks",
+                      "name": "Fill in the blanks"
+                    },
+                    {
+                      "id": "en.vocabulary",
+                      "name": "Vocabulary"
+                    },
+                    {
+                      "id": "en.spellings",
+                      "name": "Spellings / detecting mis-spelt words"
+                    },
+                    {
+                      "id": "en.grammar",
+                      "name": "Grammar"
+                    },
+                    {
+                      "id": "en.sentence_structure",
+                      "name": "Sentence Structure"
+                    },
+                    {
+                      "id": "en.synonyms",
+                      "name": "Synonyms"
+                    },
+                    {
+                      "id": "en.antonyms",
+                      "name": "Antonyms"
+                    },
+                    {
+                      "id": "en.sentence_completion",
+                      "name": "Sentence Completion"
+                    },
+                    {
+                      "id": "en.idioms_phrases",
+                      "name": "Phrases and Idiomatic use of Words"
+                    },
+                    {
+                      "id": "en.comprehension",
+                      "name": "Comprehension / passages"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paper": "paper-iii",
+              "sections": [
+                {
+                  "section_id": "st",
+                  "name": "Statistics",
+                  "topics": [
+                    {
+                      "id": "st.probability_theory",
+                      "name": "Probability Theory"
+                    },
+                    {
+                      "id": "st.random_variable_distributions",
+                      "name": "Random Variable and Probability Distributions"
+                    },
+                    {
+                      "id": "st.collection_classification_presentation",
+                      "name": "Collection, Classification and Presentation of Statistical Data"
+                    },
+                    {
+                      "id": "st.central_tendency",
+                      "name": "Measures of Central Tendency"
+                    },
+                    {
+                      "id": "st.dispersion",
+                      "name": "Measures of Dispersion"
+                    },
+                    {
+                      "id": "st.correlation_regression",
+                      "name": "Correlation and Regression"
+                    },
+                    {
+                      "id": "st.sampling_theory",
+                      "name": "Sampling Theory"
+                    },
+                    {
+                      "id": "st.statistical_inference",
+                      "name": "Statistical Inference"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "paper": "paper-iv",
+              "sections": [
+                {
+                  "section_id": "fe",
+                  "name": "General Studies (Finance and Economics)",
+                  "topics": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tier": "tier-3",
+          "papers": [
+            {
+              "paper": "descriptive",
+              "sections": [
+                {
+                  "section_id": "wr",
+                  "name": "Descriptive paper (Essay / Precis / Letter / Application)",
+                  "topics": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "era_id": "2022-2025-two-tier",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "label": "Two CBT tiers; descriptive removed; Computer Knowledge module; Paper-III omitted in 2024-25",
+      "sources": [
+        {
+          "label": "CGL 2022 official notice 17.09.2022",
+          "local": "papers/official/notice-known/2022/notice_CGLE_17092022.pdf",
+          "confidence": "official_pdf"
+        },
+        {
+          "label": "CGL 2024 official notice",
+          "local": "papers/official/notice-boards/2024/Notice_of_CGLE_2024_06_24.pdf",
+          "confidence": "official_pdf"
+        },
+        {
+          "label": "SSC Annual Report 2022-23",
+          "local": "papers/text/annual-reports/Annual_Report_2022-23_English.txt",
+          "confidence": "official_pdf"
+        }
+      ],
+      "notes": "Applied from the CGL 2022 notice of 17.09.2022 (DoP&T 10.09.2022; Expert Committee 08.08.2022). Tier-II Paper-I is a composite paper (Mathematical Abilities, Reasoning, English, GA, Computer Knowledge, plus DEST). Paper-III (Finance & Economics for AAO) is in the 2022 and 2023 notices and was left out of the 2024 and 2025 cycle schemes. Topics for Paper-III remain in the catalog for mapping earlier/later cycles.",
+      "tree": [
+        {
+          "tier": "tier-1",
+          "papers": [
+            {
+              "paper": "tier-1",
+              "sections": [
+                {
+                  "section_id": "gi",
+                  "name": "General Intelligence & Reasoning",
+                  "topics": []
+                },
+                {
+                  "section_id": "ga",
+                  "name": "General Awareness",
+                  "topics": []
+                },
+                {
+                  "section_id": "qa",
+                  "name": "Quantitative Aptitude",
+                  "topics": []
+                },
+                {
+                  "section_id": "en",
+                  "name": "English Comprehension",
+                  "topics": [
+                    {
+                      "id": "en.comprehension",
+                      "name": "Comprehension / passages"
+                    },
+                    {
+                      "id": "en.writing_ability",
+                      "name": "Writing ability"
+                    },
+                    {
+                      "id": "en.correct_english",
+                      "name": "Ability to understand correct English"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tier": "tier-2",
+          "papers": [
+            {
+              "paper": "paper-i",
+              "sections": [
+                {
+                  "section_id": "qa",
+                  "name": "Part A of Section-I — Mathematical Abilities",
+                  "topics": []
+                },
+                {
+                  "section_id": "gi",
+                  "name": "Part B of Section-I — Reasoning and General Intelligence",
+                  "topics": []
+                },
+                {
+                  "section_id": "en",
+                  "name": "Part A of Section-II — English Language and Comprehension",
+                  "topics": []
+                },
+                {
+                  "section_id": "ga",
+                  "name": "Part B of Section-II — General Awareness",
+                  "topics": []
+                },
+                {
+                  "section_id": "ck",
+                  "name": "Section-III — Computer Knowledge / Proficiency",
+                  "topics": []
+                }
+              ]
+            },
+            {
+              "paper": "paper-ii",
+              "sections": [
+                {
+                  "section_id": "st",
+                  "name": "Statistics (JSO)",
+                  "topics": []
+                }
+              ]
+            },
+            {
+              "paper": "paper-iii",
+              "sections": [
+                {
+                  "section_id": "fe",
+                  "name": "General Studies — Finance and Economics (AAO); in scheme for 2022-23 only within this era",
+                  "topics": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "era_id": "2026-two-tier-sectional",
+      "years": [
+        2026
+      ],
+      "label": "Two CBT tiers; Paper-III restored; sectional timers",
+      "sources": [
+        {
+          "label": "CGL 2026 official notice",
+          "local": "papers/official/notice-boards/2026/Notice_of_adv_cgl_2026.pdf",
+          "confidence": "official_pdf"
+        },
+        {
+          "label": "SSC normalisation notice dated 02-06-2025 (cited in CGL 2026 notice)",
+          "confidence": "official_pdf"
+        }
+      ],
+      "notes": "2026 notice: Paper-III returns; Tier-I sectional timer 15 minutes per subject (20 minutes for scribes); Tier-II Paper-I also sectional. Indicative syllabus headings match the 2022 Tier-II structure (including mean/median/mode and simple probability under Mathematical Abilities).",
+      "tree": [
+        {
+          "tier": "tier-1",
+          "papers": [
+            {
+              "paper": "tier-1",
+              "sections": [
+                {
+                  "section_id": "gi",
+                  "name": "General Intelligence & Reasoning",
+                  "topics": []
+                },
+                {
+                  "section_id": "ga",
+                  "name": "General Awareness",
+                  "topics": []
+                },
+                {
+                  "section_id": "qa",
+                  "name": "Quantitative Aptitude",
+                  "topics": []
+                },
+                {
+                  "section_id": "en",
+                  "name": "English Comprehension",
+                  "topics": [
+                    {
+                      "id": "en.comprehension",
+                      "name": "Comprehension / passages"
+                    },
+                    {
+                      "id": "en.writing_ability",
+                      "name": "Writing ability"
+                    },
+                    {
+                      "id": "en.correct_english",
+                      "name": "Ability to understand correct English"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tier": "tier-2",
+          "papers": [
+            {
+              "paper": "paper-i",
+              "sections": [
+                {
+                  "section_id": "qa",
+                  "name": "Part A of Section-I — Mathematical Abilities",
+                  "topics": []
+                },
+                {
+                  "section_id": "gi",
+                  "name": "Part B of Section-I — Reasoning and General Intelligence",
+                  "topics": []
+                },
+                {
+                  "section_id": "en",
+                  "name": "Part A of Section-II — English Language and Comprehension",
+                  "topics": []
+                },
+                {
+                  "section_id": "ga",
+                  "name": "Part B of Section-II — General Awareness",
+                  "topics": []
+                },
+                {
+                  "section_id": "ck",
+                  "name": "Section-III — Computer Knowledge / Proficiency",
+                  "topics": []
+                }
+              ]
+            },
+            {
+              "paper": "paper-ii",
+              "sections": [
+                {
+                  "section_id": "st",
+                  "name": "Statistics",
+                  "topics": []
+                }
+              ]
+            },
+            {
+              "paper": "paper-iii",
+              "sections": [
+                {
+                  "section_id": "fe",
+                  "name": "General Studies — Finance and Economics",
+                  "topics": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "syllabus_versions": [
+    {
+      "year": 1999,
+      "notice": "DoPT Resolution No.39018/1/98-Estt.(B) dated 21 May 1999, effective 1 June 1999; DoPT CSS recruitment page",
+      "compared_to_era": null,
+      "added": [],
+      "removed": [],
+      "renamed": [],
+      "listed_explicitly": [],
+      "notes": "Official start of three-tier All India Level Combined Graduate Level Examination for Assistants (and, in subsequent practice, a combined graduate-level exam). Topic-level syllabus for 1999 is not in this dataset."
+    },
+    {
+      "year": 2010,
+      "notice": "CGL 2010 official notice; AR 2009-10 §3.6",
+      "compared_to_era": "pre-2010-prelim-main",
+      "added": [
+        "gi.analogy",
+        "gi.similarities_differences",
+        "gi.space_visualization",
+        "gi.space_orientation",
+        "gi.problem_solving",
+        "gi.analysis",
+        "gi.judgement",
+        "gi.decision_making",
+        "gi.visual_memory",
+        "gi.discrimination",
+        "gi.observation",
+        "gi.relationship_concepts",
+        "gi.arithmetical_reasoning",
+        "gi.classification",
+        "gi.series",
+        "gi.coding_decoding",
+        "gi.statement_conclusion",
+        "gi.syllogism",
+        "en.comprehension",
+        "en.writing_ability",
+        "en.correct_english",
+        "en.error_spotting",
+        "en.fill_blanks",
+        "en.vocabulary",
+        "en.spellings",
+        "en.grammar",
+        "en.sentence_structure",
+        "en.synonyms",
+        "en.antonyms",
+        "en.sentence_completion",
+        "en.idioms_phrases",
+        "en.comprehension",
+        "qa.number_system",
+        "qa.whole_numbers",
+        "qa.decimals_fractions",
+        "qa.number_relationships",
+        "qa.fundamental_operations",
+        "qa.percentage",
+        "qa.ratio_proportion",
+        "qa.averages",
+        "qa.interest",
+        "qa.interest.simple",
+        "qa.interest.compound",
+        "qa.profit_loss",
+        "qa.discount",
+        "qa.data.tables_graphs",
+        "qa.mensuration",
+        "qa.mensuration.triangle",
+        "qa.mensuration.prism",
+        "qa.mensuration.cone",
+        "qa.mensuration.cylinder",
+        "qa.mensuration.sphere",
+        "qa.mensuration.hemisphere",
+        "qa.mensuration.parallelepiped",
+        "qa.mensuration.pyramid",
+        "qa.time_distance",
+        "qa.time_work",
+        "st.probability_theory",
+        "st.random_variable_distributions",
+        "st.collection_classification_presentation",
+        "st.central_tendency",
+        "st.dispersion",
+        "st.correlation_regression",
+        "st.sampling_theory",
+        "st.statistical_inference"
+      ],
+      "removed": [],
+      "renamed": [],
+      "listed_explicitly": [],
+      "notes": "First recovered official topic lists. 'Added' here means first listed in this dataset, not necessarily new to the exam in 2010. Tier-I Quantitative section is officially 'Numerical Aptitude'; Tier-II Paper-I is 'Arithmetic Ability'. GA explicitly names sports, General Polity and Indian Constitution."
+    },
+    {
+      "year": 2015,
+      "notice": "CGL 2015 official notice",
+      "compared_to_era": "2010-2014-omr-revised",
+      "added": [
+        "ga.general_policy"
+      ],
+      "removed": [],
+      "renamed": [
+        {
+          "from_id": "qa",
+          "old_official_label": "Numerical Aptitude (Tier-I)",
+          "new_official_label": "Quantitative Aptitude (Tier-I)"
+        },
+        {
+          "from_id": "qa",
+          "old_official_label": "Arithmetic Ability (Tier-II Paper-I)",
+          "new_official_label": "Quantitative Abilities (Tier-II Paper-I)"
+        }
+      ],
+      "listed_explicitly": [],
+      "notes": "Sports and Indian Constitution cease to appear as named GA headings (not evidence they stopped being asked). General Policy replaces the 2010 'General Polity' wording. Detailed GI subtopics are listed explicitly."
+    },
+    {
+      "year": 2016,
+      "notice": "CGL 2016 notice and 1 July 2016 revised scheme (pattern change is larger than the topic list); Finance & Economics paper in this era",
+      "compared_to_era": "2015-omr",
+      "added": [],
+      "removed": [],
+      "renamed": [],
+      "listed_explicitly": [],
+      "notes": "Interviews dispensed with. CBT from June 2016. Descriptive Tier-III added in the 1 July 2016 revision. AAO Finance & Economics paper is treated as added to the recovered topic catalog in this year (confirm against any earlier AAO-specific paper if a pre-2016 official syllabus surfaces)."
+    },
+    {
+      "year": 2022,
+      "notice": "CGL 2022 official notice 17.09.2022",
+      "compared_to_era": "2016-2021-cbt-descriptive",
+      "added": [
+        "qa.central_tendency",
+        "qa.simple_probability",
+        "qa.interest.simple",
+        "qa.interest.compound"
+      ],
+      "removed": [],
+      "renamed": [
+        {
+          "from_id": "qa",
+          "old_official_label": "Quantitative Abilities (Tier-II Paper-I)",
+          "new_official_label": "Mathematical Abilities (Tier-II Paper-I Part A of Section-I)"
+        }
+      ],
+      "listed_explicitly": [
+        "en.homonyms",
+        "en.one_word_substitution",
+        "en.sentence_improvement",
+        "en.voice",
+        "en.narration",
+        "en.sentence_shuffling",
+        "en.para_jumbles",
+        "en.cloze"
+      ],
+      "notes": "Descriptive paper removed. Computer Knowledge module added. Several English item types that coaching already treated as standard are listed explicitly in the official T2 syllabus. Statistics syllabus in the 2022+ notices adds ANOVA, time series, index numbers, and moments/skewness/kurtosis as named headings."
+    },
+    {
+      "year": 2024,
+      "notice": "CGL 2024 official notice",
+      "compared_to_era": "2022-2025-two-tier",
+      "added": [],
+      "removed": [],
+      "renamed": [],
+      "listed_explicitly": [],
+      "notes": "Paper-III (Finance and Economics) was omitted from the 2024 and 2025 cycle schemes. Topics are not deleted from the catalog; they were out of force for those two cycles."
+    },
+    {
+      "year": 2026,
+      "notice": "CGL 2026 official notice",
+      "compared_to_era": "2022-2025-two-tier",
+      "added": [],
+      "removed": [],
+      "renamed": [],
+      "listed_explicitly": [],
+      "notes": "Paper-III restored. Sectional timers are a pattern change, not a syllabus-topic change. Indicative syllabus headings align with the 2022 Tier-II list."
+    }
+  ]
+}
