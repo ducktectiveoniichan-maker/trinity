@@ -137,3 +137,10 @@ claude.ai needs a running HTTPS endpoint, not a repo link. Any host that sets `$
 
 - **Render (free):** New > Blueprint > this repo (`render.yaml`). Connector URL: `https://<service>.onrender.com/mcp`.
 - **Any container host:** the `Dockerfile` (Hugging Face Spaces, Fly, Railway, Cloud Run).
+
+## Claude plugin (one-file install)
+
+`plugin/` holds a Claude plugin: the hosted connector plus a short skill on how to use it. Zip and upload it
+at claude.ai > Plugins > Upload a plugin:
+
+    cd plugin && zip -r ../trinity-plugin.zip .claude-plugin .mcp.json skills
