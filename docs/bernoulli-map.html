@@ -1,0 +1,189 @@
+<title>Bernoulli's map</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a study aid read by aspirants and the friend who asked for it
+   IDEA an OMR answer sheet, the exam's own printed object: bubbles in red print, shaded in graphite
+   PICTURE the average CGL Tier-I paper rebuilt as four rows of 25 bubbles in the order SSC set them
+   COLOUR white sheet, OMR magenta-red print, graphite shading, one highlighter yellow for the chosen topic
+   TYPE Barlow Condensed for printed headings, Barlow for text
+   LAYOUT title and view switch across the top, the sheet full width beneath, a detail strip, then four findings */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121317);--ink:light-dark(#15171c,#ecebe7);--print:light-dark(#c4124f,#ff6b93);--tray:light-dark(#fbe7ee,#2a1a21);--lead:light-dark(#2a2d34,#e6e3dc);--muted:light-dark(#5b606c,#a6aab3);--hl:#ffd400;--rule:light-dark(#f0c3d2,#4a2633)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(22px,3.4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+h1{font:700 clamp(32px,4.4vw,50px)/1.05 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin:0 0 10px;color:var(--ink)}
+.lede{margin:0;max-width:62ch;color:var(--muted)}
+.lede b{color:var(--ink);font-weight:600}
+.seg{display:inline-flex;border:1.5px solid var(--print);border-radius:999px;padding:3px;gap:2px}
+.seg button{font:600 15px Barlow,sans-serif;border:0;background:none;color:var(--print);padding:8px 16px;border-radius:999px;cursor:pointer;min-height:40px}
+.seg button[aria-pressed=true]{background:var(--print);color:var(--bg)}
+.seg button:focus-visible,.chip:focus-visible,.q:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px;font-size:14px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:16px;height:16px;border-radius:50%;display:inline-block}
+.sheet{border:1.5px solid var(--print);border-radius:14px;overflow:hidden}
+.sec{display:grid;grid-template-columns:190px minmax(0,1fr);border-top:1.5px solid var(--rule)}
+.sec:first-child{border-top:0}
+.sname{background:var(--tray);padding:16px;border-right:1.5px solid var(--rule)}
+.sname h2{font:700 22px/1.1 "Barlow Condensed",sans-serif;color:var(--print);margin:0 0 6px}
+.sname p{margin:0;font-size:13px;color:var(--muted)}
+.body{padding:16px 18px 14px}
+.qs{display:grid;grid-template-columns:repeat(25,minmax(0,1fr));gap:5px}
+.q{aspect-ratio:1;border-radius:50%;border:1.5px solid var(--print);background:var(--bg);color:var(--print);font:600 12px Barlow,sans-serif;display:grid;place-items:center;cursor:pointer;padding:0;font-variant-numeric:tabular-nums}
+.q.fixed{background:var(--lead);border-color:var(--lead);color:var(--bg)}
+.q.steady{background:color-mix(in srgb,var(--lead) 52%,var(--bg));border-color:color-mix(in srgb,var(--lead) 60%,var(--bg));color:var(--bg)}
+.q.lottery{background:repeating-linear-gradient(45deg,var(--lead) 0 2px,transparent 2px 6px);border-color:var(--lead);color:var(--ink)}
+.q.block{border:2px dashed var(--lead);color:var(--ink)}
+.q.other{border:1.5px dotted var(--muted);color:var(--muted)}
+.q.on{box-shadow:0 0 0 3px var(--hl);border-color:var(--hl)}
+.q.lottery span,.q.block span{background:var(--bg);border-radius:4px;padding:0 2px}
+.brk{display:grid;grid-template-columns:repeat(25,minmax(0,1fr));gap:5px;margin-top:6px;height:22px}
+.brk div{border-top:2px solid var(--rule);font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;padding-top:2px;text-align:center}
+.brk div.on{border-color:var(--hl);color:var(--ink);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chip{font:500 14px Barlow,sans-serif;border:1px solid var(--rule);background:none;color:var(--ink);border-radius:999px;padding:4px 10px;cursor:pointer;min-height:32px}
+.chip b{font-weight:600;color:var(--print);font-variant-numeric:tabular-nums}
+.chip.on{background:var(--hl);border-color:var(--hl);color:#15171c}.chip.on b{color:#15171c}
+.empty{color:var(--muted);font-size:14px;margin:8px 0 0}
+.detail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px 40px;margin-top:22px;padding:20px 22px;border-radius:14px;background:var(--tray)}
+.big{font:700 clamp(40px,6vw,64px)/1 "Barlow Condensed",sans-serif;color:var(--print);white-space:nowrap}
+.dname{font:700 24px/1.15 "Barlow Condensed",sans-serif;margin:0 0 4px}
+.facts{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.facts li{display:flex;gap:10px;align-items:baseline}
+.facts .k{width:7.5em;flex:none;color:var(--muted);font-size:14px}
+.yr{display:grid;grid-template-columns:3em minmax(0,1fr) 3.2em;gap:8px;align-items:center;font-size:14px}
+.yr .bar{height:10px;border-radius:5px;background:var(--rule);overflow:hidden}.yr .bar i{display:block;height:100%;background:var(--lead)}
+.yr .v{text-align:right;font-variant-numeric:tabular-nums}
+code{font-size:13px;overflow-wrap:anywhere;color:var(--muted)}
+.finds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 48px}
+.find{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:baseline;border-top:1.5px solid var(--rule);padding-top:14px}
+.find .n{font:700 clamp(30px,3.6vw,42px)/1 "Barlow Condensed",sans-serif;color:var(--print);white-space:nowrap}
+.find p{margin:0}
+h3{font:700 26px/1.1 "Barlow Condensed",sans-serif;margin:0 0 18px}
+footer{color:var(--muted);font-size:14px}
+@media(max-width:900px){header .wrap{grid-template-columns:minmax(0,1fr)}.sec{grid-template-columns:minmax(0,1fr)}.sname{border-right:0;border-bottom:1.5px solid var(--rule);padding:12px 16px}.detail{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.q{font-size:0}.q span{display:none}.qs{grid-template-columns:repeat(13,minmax(0,1fr));gap:6px}.brk{display:none}.finds{grid-template-columns:minmax(0,1fr)}.body{padding:12px}}
+</style>
+<header class="band"><div class="wrap">
+  <div>
+    <h1>A CGL Tier-I paper, rebuilt from past sittings</h1>
+    <p class="lede">Each row is one section of 25 questions in the order SSC set them, averaged over <b>98 real section sittings from 2016 and 2017</b>. A dark bubble is a slot the setter filled the same way every time: marks you can bank.</p>
+  </div>
+  <div>
+    <div class="seg" role="group" aria-label="Which sittings">
+      <button id="v-all" aria-pressed="true" data-v="all">2016 and 2017</button>
+      <button id="v-2016" aria-pressed="false" data-v="2016">2016</button>
+      <button id="v-2017" aria-pressed="false" data-v="2017">2017</button>
+    </div>
+    <div class="legend">
+      <span><i class="q fixed" style="aspect-ratio:auto"></i>same every sitting</span>
+      <span><i class="q steady" style="aspect-ratio:auto"></i>varies a little</span>
+      <span><i class="q lottery" style="aspect-ratio:auto"></i>swings</span>
+      <span><i class="q block" style="aspect-ratio:auto"></i>a passage, or nothing</span>
+      <span><i class="q other" style="aspect-ratio:auto"></i>small topics</span>
+    </div>
+  </div>
+</div></header>
+<main class="band" style="padding-top:0"><div class="wrap">
+  <div class="sheet" id="sheet"></div>
+  <section class="detail" id="detail" aria-live="polite"></section>
+</div></main>
+<section class="band"><div class="wrap">
+  <h3>What the sheet shows</h3>
+  <div class="finds">
+    <div class="find"><span class="n">Q1 to Q6</span><p>Three analogies, then three classification questions, opened Reasoning in every complete 2016 sitting. The whole section ran on a template.</p></div>
+    <div class="find"><span class="n">&minus;0.99</span><p>Within 2016, a comprehension passage took the fill-in-the-blanks' place almost exactly. In 2017 the passage became a cloze test, and para jumbles, voice and narration arrived.</p></div>
+    <div class="find"><span class="n">9.7 of 25</span><p>Quant questions on algebra, geometry, trigonometry and mensuration. Algebra doubled from 2016 to 2017 (1.7 to 3.5 per sitting).</p></div>
+    <div class="find"><span class="n">7 of 25</span><p>General Awareness questions on science, in every sitting: biology 3.0, physics 2.3, chemistry 1.8. The largest single block in GA.</p></div>
+  </div>
+</div></section>
+<footer class="band" style="padding-top:0"><div class="wrap">Measured by Trinity's Bernoulli engine from 3,930 real CGL questions after relabelling and cleaning. Reasoning uses 2016 only; Quant sittings average 22 of 25 surviving items because figure questions were lost in extraction. A record of past papers, not a forecast.</div></footer>
+<script id="d" type="application/json">{"gi":{"name":"General Intelligence & Reasoning","base":"CGL 2016 Tier-I, 16 sittings","eff":16.2,"rows":[{"id":"gi.analogy","n":"Analogy","s":3.33,"lo":3.19,"hi":3.48,"k":16,"N":16,"b":"fixed-slot","p":0.05,"y":{"2016":3.33},"wp":3.33},{"id":"gi.classification","n":"Classification","s":3.27,"lo":3.07,"hi":3.46,"k":16,"N":16,"b":"fixed-slot","p":0.19,"y":{"2016":3.27},"wp":3.27},{"id":"gi.series.semantic","n":"Letter-gap series","s":1.11,"lo":1.06,"hi":1.16,"k":16,"N":16,"b":"fixed-slot","p":0.28,"y":{"2016":1.11},"wp":1.11},{"id":"gi.series","n":"Series","s":2.15,"lo":1.85,"hi":2.42,"k":15,"N":16,"b":"fixed-slot","p":0.36,"y":{"2016":2.15},"wp":2.29},{"id":"gi.relationship_concepts","n":"Blood relations","s":0.93,"lo":0.67,"hi":1.19,"k":12,"N":16,"b":"fixed-slot","p":0.43,"y":{"2016":0.93},"wp":1.24},{"id":"gi.arithmetical_reasoning","n":"Ranking, ages, calendar","s":1.02,"lo":0.7,"hi":1.33,"k":11,"N":16,"b":"steady","p":0.47,"y":{"2016":1.02},"wp":1.48},{"id":"gi.word_building","n":"Word building","s":1.11,"lo":1.06,"hi":1.16,"k":16,"N":16,"b":"fixed-slot","p":0.51,"y":{"2016":1.11},"wp":1.11},{"id":"gi.series.number","n":"Number series","s":0.37,"lo":0.08,"hi":0.67,"k":4,"N":16,"b":"lottery","p":0.59,"y":{"2016":0.37},"wp":1.47},{"id":"gi.symbolic_operations","n":"Sign operations","s":1.05,"lo":0.91,"hi":1.15,"k":15,"N":16,"b":"fixed-slot","p":0.61,"y":{"2016":1.05},"wp":1.12},{"id":"gi.numerical_operations","n":"Missing number","s":1.92,"lo":1.73,"hi":2.12,"k":16,"N":16,"b":"fixed-slot","p":0.66,"y":{"2016":1.92},"wp":1.92},{"id":"gi.space_orientation","n":"Directions","s":1.18,"lo":1.08,"hi":1.3,"k":16,"N":16,"b":"fixed-slot","p":0.72,"y":{"2016":1.18},"wp":1.18},{"id":"gi.coding_decoding","n":"Coding","s":2.22,"lo":2.13,"hi":2.32,"k":16,"N":16,"b":"fixed-slot","p":0.78,"y":{"2016":2.22},"wp":2.22},{"id":"gi.statement_conclusion","n":"Statement & conclusion","s":1.11,"lo":1.06,"hi":1.16,"k":16,"N":16,"b":"fixed-slot","p":0.79,"y":{"2016":1.11},"wp":1.11},{"id":"gi.observation","n":"Figure counting","s":0.81,"lo":0.61,"hi":1.01,"k":12,"N":16,"b":"fixed-slot","p":0.81,"y":{"2016":0.81},"wp":1.09},{"id":"gi.venn_diagrams","n":"Venn diagrams","s":0.58,"lo":0.38,"hi":0.78,"k":9,"N":16,"b":"fixed-slot","p":0.81,"y":{"2016":0.58},"wp":1.03},{"id":"gi.pattern_completion","n":"Pattern completion","s":0.57,"lo":0.38,"hi":0.76,"k":9,"N":16,"b":"fixed-slot","p":0.83,"y":{"2016":0.57},"wp":1.01},{"id":"gi.embedded_figures","n":"Embedded figures","s":0.57,"lo":0.38,"hi":0.76,"k":9,"N":16,"b":"fixed-slot","p":0.87,"y":{"2016":0.57},"wp":1.01},{"id":"gi.pattern_folding","n":"Paper folding","s":0.57,"lo":0.38,"hi":0.76,"k":9,"N":16,"b":"fixed-slot","p":0.92,"y":{"2016":0.57},"wp":1.01},{"id":"gi.space_visualization","n":"Mirror, dice","s":0.86,"lo":0.64,"hi":1.08,"k":12,"N":16,"b":"fixed-slot","p":0.94,"y":{"2016":0.86},"wp":1.15}],"years":{"2016":16}},"qa":{"name":"Quantitative Aptitude","base":"CGL 2016-17 Tier-I, 20 sittings","eff":19.0,"rows":[{"id":"qa.time_work","n":"Time & work","s":1.03,"lo":0.89,"hi":1.14,"k":18,"N":20,"b":"fixed-slot","p":0.07,"y":{"2016":1.07,"2017":0.95},"wp":1.14},{"id":"qa.geometry.quadrilaterals","n":"Quadrilaterals","s":0.57,"lo":0.33,"hi":0.84,"k":9,"N":20,"b":"steady","p":0.23,"y":{"2016":0.61,"2017":0.49},"wp":1.27},{"id":"qa.profit_loss","n":"Profit & loss","s":1.97,"lo":1.63,"hi":2.37,"k":19,"N":20,"b":"fixed-slot","p":0.24,"y":{"2016":1.86,"2017":2.18},"wp":2.07},{"id":"qa.time_distance","n":"Time & distance","s":1.25,"lo":1.04,"hi":1.5,"k":19,"N":20,"b":"fixed-slot","p":0.3,"y":{"2016":1.34,"2017":1.1},"wp":1.32},{"id":"qa.number_system","n":"Number system","s":1.13,"lo":0.91,"hi":1.35,"k":17,"N":20,"b":"fixed-slot","p":0.34,"y":{"2016":1.25,"2017":0.92},"wp":1.33},{"id":"qa.mensuration","n":"Mensuration","s":0.38,"lo":0.16,"hi":0.64,"k":6,"N":20,"b":"steady","p":0.38,"y":{"2016":0.35,"2017":0.45},"wp":1.28},{"id":"qa.averages","n":"Averages","s":1.12,"lo":0.95,"hi":1.29,"k":18,"N":20,"b":"fixed-slot","p":0.4,"y":{"2016":1.07,"2017":1.23},"wp":1.25},{"id":"qa.ratio_proportion","n":"Ratio","s":0.96,"lo":0.67,"hi":1.26,"k":13,"N":20,"b":"steady","p":0.42,"y":{"2016":1.06,"2017":0.79},"wp":1.48},{"id":"qa.percentage","n":"Percentage","s":1.73,"lo":1.23,"hi":2.28,"k":16,"N":20,"b":"lottery","p":0.45,"y":{"2016":1.47,"2017":2.21},"wp":2.16},{"id":"qa.algebra.identities","n":"Algebra","s":2.3,"lo":1.83,"hi":2.76,"k":18,"N":20,"b":"steady","p":0.48,"y":{"2016":1.68,"2017":3.45},"wp":2.56},{"id":"qa.interest.simple","n":"Simple interest","s":0.84,"lo":0.66,"hi":1.02,"k":15,"N":20,"b":"fixed-slot","p":0.51,"y":{"2016":0.8,"2017":0.93},"wp":1.13},{"id":"qa.geometry.circle","n":"Circles","s":1.49,"lo":1.04,"hi":1.93,"k":15,"N":20,"b":"steady","p":0.52,"y":{"2016":1.78,"2017":0.96},"wp":1.99},{"id":"qa.geometry.triangle_centres","n":"Triangles","s":2.31,"lo":1.84,"hi":2.78,"k":17,"N":20,"b":"steady","p":0.53,"y":{"2016":2.48,"2017":2.0},"wp":2.72},{"id":"qa.square_roots","n":"Simplification","s":0.71,"lo":0.33,"hi":1.14,"k":7,"N":20,"b":"lottery","p":0.55,"y":{"2016":0.85,"2017":0.47},"wp":2.04},{"id":"qa.trig.ratios","n":"Trigonometry","s":2.19,"lo":1.75,"hi":2.59,"k":18,"N":20,"b":"fixed-slot","p":0.68,"y":{"2016":1.77,"2017":2.96},"wp":2.43},{"id":"qa.trig.heights_distances","n":"Heights & distances","s":0.47,"lo":0.27,"hi":0.69,"k":8,"N":20,"b":"steady","p":0.76,"y":{"2016":0.64,"2017":0.16},"wp":1.17},{"id":"qa.data.tables_graphs","n":"Data interpretation","s":2.44,"lo":1.9,"hi":2.98,"k":18,"N":20,"b":"steady","p":0.93,"y":{"2016":2.58,"2017":2.19},"wp":2.72},{"id":"qa.data.pie_chart","n":"Pie charts","s":0.59,"lo":0.17,"hi":1.12,"k":4,"N":20,"b":"lottery","p":0.94,"y":{"2016":0.91,"2017":0.0},"wp":2.94}],"years":{"2016":13,"2017":7}},"en":{"name":"English Comprehension","base":"CGL 2016-17 Tier-I, 30 sittings","eff":10.8,"rows":[{"id":"en.synonyms","n":"Synonyms","s":1.41,"lo":1.27,"hi":1.56,"k":30,"N":30,"b":"fixed-slot","p":0.11,"y":{"2016":1.02,"2017":2.01},"wp":1.41},{"id":"en.error_spotting","n":"Error spotting","s":2.6,"lo":2.44,"hi":2.76,"k":30,"N":30,"b":"fixed-slot","p":0.13,"y":{"2016":2.99,"2017":2.01},"wp":2.6},{"id":"en.antonyms","n":"Antonyms","s":1.45,"lo":1.3,"hi":1.6,"k":30,"N":30,"b":"fixed-slot","p":0.19,"y":{"2016":1.07,"2017":2.01},"wp":1.45},{"id":"en.spellings","n":"Spellings","s":1.41,"lo":1.27,"hi":1.56,"k":30,"N":30,"b":"fixed-slot","p":0.38,"y":{"2016":1.02,"2017":2.01},"wp":1.41},{"id":"en.idioms_phrases","n":"Idioms","s":2.56,"lo":2.38,"hi":2.74,"k":30,"N":30,"b":"fixed-slot","p":0.4,"y":{"2016":2.99,"2017":1.92},"wp":2.56},{"id":"en.fill_blanks","n":"Fill blanks","s":4.11,"lo":3.48,"hi":4.78,"k":30,"N":30,"b":"lottery","p":0.49,"y":{"2016":4.1,"2017":4.11},"wp":4.11},{"id":"en.one_word_substitution","n":"One-word subst.","s":2.63,"lo":2.47,"hi":2.79,"k":30,"N":30,"b":"fixed-slot","p":0.53,"y":{"2016":3.05,"2017":2.01},"wp":2.63},{"id":"en.sentence_improvement","n":"Sentence improvement","s":3.85,"lo":3.4,"hi":4.32,"k":30,"N":30,"b":"steady","p":0.66,"y":{"2016":5.08,"2017":2.01},"wp":3.85},{"id":"en.para_jumbles","n":"Para jumbles","s":0.8,"lo":0.53,"hi":1.07,"k":12,"N":30,"b":"lottery","p":0.69,"y":{"2016":0.0,"2017":2.01},"wp":2.01},{"id":"en.voice","n":"Voice","s":0.43,"lo":0.27,"hi":0.57,"k":13,"N":30,"b":"fixed-slot","p":0.74,"y":{"2016":0.06,"2017":1.0},"wp":1.0},{"id":"en.narration","n":"Narration","s":0.4,"lo":0.27,"hi":0.54,"k":12,"N":30,"b":"steady","p":0.79,"y":{"2016":0.0,"2017":1.0},"wp":1.0},{"id":"en.comprehension","n":"Comprehension","s":2.17,"lo":1.5,"hi":3.0,"k":13,"N":30,"b":"block","p":0.9,"y":{"2016":3.62,"2017":0.0},"wp":5.02},{"id":"en.cloze","n":"Cloze","s":1.17,"lo":0.5,"hi":1.83,"k":7,"N":30,"b":"block","p":0.92,"y":{"2016":0.0,"2017":2.92},"wp":5.0}],"years":{"2016":18,"2017":12}},"ga":{"name":"General Awareness","base":"CGL 2016-17 Tier-I, 32 sittings","eff":10.3,"rows":[{"id":"ga.economy","n":"Economy","s":2.0,"lo":1.74,"hi":2.26,"k":30,"N":32,"b":"fixed-slot","p":0.26,"y":{"2016":2.05,"2017":1.93},"wp":2.14},{"id":"ga.history:medieval","n":"Medieval history","s":0.51,"lo":0.32,"hi":0.7,"k":14,"N":32,"b":"steady","p":0.26,"y":{"2016":0.42,"2017":0.64},"wp":1.17},{"id":"ga.polity","n":"Polity","s":2.04,"lo":1.87,"hi":2.2,"k":32,"N":32,"b":"fixed-slot","p":0.31,"y":{"2016":2.0,"2017":2.09},"wp":2.04},{"id":"ga.history:ancient","n":"Ancient history","s":0.5,"lo":0.31,"hi":0.72,"k":12,"N":32,"b":"steady","p":0.37,"y":{"2016":0.74,"2017":0.16},"wp":1.34},{"id":"ga.history:modern","n":"Modern history","s":1.21,"lo":0.99,"hi":1.42,"k":27,"N":32,"b":"fixed-slot","p":0.38,"y":{"2016":1.26,"2017":1.12},"wp":1.43},{"id":"ga.geography","n":"Geography","s":3.07,"lo":2.64,"hi":3.47,"k":32,"N":32,"b":"steady","p":0.43,"y":{"2016":3.84,"2017":1.93},"wp":3.07},{"id":"ga.everyday_science:biology","n":"Biology","s":2.96,"lo":2.69,"hi":3.26,"k":32,"N":32,"b":"fixed-slot","p":0.49,"y":{"2016":2.74,"2017":3.29},"wp":2.96},{"id":"ga.everyday_science:physics","n":"Physics","s":2.29,"lo":2.1,"hi":2.48,"k":32,"N":32,"b":"fixed-slot","p":0.49,"y":{"2016":2.26,"2017":2.33},"wp":2.29},{"id":"ga.environment_society","n":"Environment","s":1.23,"lo":0.92,"hi":1.57,"k":24,"N":32,"b":"steady","p":0.54,"y":{"2016":1.47,"2017":0.88},"wp":1.65},{"id":"ga.everyday_science:chemistry","n":"Chemistry","s":1.76,"lo":1.52,"hi":1.99,"k":29,"N":32,"b":"fixed-slot","p":0.54,"y":{"2016":1.53,"2017":2.09},"wp":1.94},{"id":"ga.general_policy","n":"Govt schemes","s":0.61,"lo":0.42,"hi":0.79,"k":17,"N":32,"b":"steady","p":0.55,"y":{"2016":0.53,"2017":0.72},"wp":1.14},{"id":"ga.culture","n":"Culture","s":0.82,"lo":0.6,"hi":1.04,"k":20,"N":32,"b":"steady","p":0.61,"y":{"2016":1.0,"2017":0.56},"wp":1.32},{"id":"ga.static_gk","n":"Static GK","s":0.85,"lo":0.6,"hi":1.11,"k":20,"N":32,"b":"steady","p":0.66,"y":{"2016":1.11,"2017":0.48},"wp":1.36},{"id":"ga.sports","n":"Sports","s":1.14,"lo":0.89,"hi":1.4,"k":24,"N":32,"b":"steady","p":0.69,"y":{"2016":1.21,"2017":1.05},"wp":1.52},{"id":"ga.scientific_research","n":"Sci-tech","s":0.54,"lo":0.38,"hi":0.73,"k":15,"N":32,"b":"steady","p":0.73,"y":{"2016":0.47,"2017":0.64},"wp":1.16},{"id":"ga.current_events","n":"Current affairs","s":1.96,"lo":1.57,"hi":2.41,"k":25,"N":32,"b":"steady","p":0.81,"y":{"2016":1.11,"2017":3.22},"wp":2.51},{"id":"ga.neighbouring_countries","n":"Neighbours","s":0.39,"lo":0.25,"hi":0.54,"k":12,"N":32,"b":"steady","p":0.89,"y":{"2016":0.21,"2017":0.64},"wp":1.03}],"years":{"2016":19,"2017":13}}}</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('d').textContent);
+const ORDER = ['gi','qa','en','ga'];
+const BAND = {'fixed-slot':'fixed','steady':'steady','lottery':'lottery','block':'block'};
+const BANDTXT = {'fixed-slot':'About the same count every sitting: a fixed slot in the template.','steady':'Varies a little from sitting to sitting.','lottery':'Swings from sitting to sitting.','block':'Arrives as a block of about 5, or not at all.'};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let view = 'all', sel = 'gi.analogy';
+const byId = {};
+ORDER.forEach(k => D[k].rows.forEach(r => { byId[r.id] = Object.assign({sec:k}, r); }));
+
+function alloc(sec){
+  const S = D[sec];
+  if (view !== 'all' && !(view in S.years)) return null;
+  const val = r => view === 'all' ? r.s : (r.y[view] || 0);
+  const items = S.rows.map(r => ({id:r.id, v:val(r)})).filter(o => o.v > 0.05);
+  const tot = items.reduce((a,o) => a + o.v, 0);
+  if (tot < 25) items.push({id:'other', v:25 - tot});
+  const sum = items.reduce((a,o) => a + o.v, 0);
+  items.forEach(o => { o.raw = o.v * 25 / sum; o.n = Math.floor(o.raw); o.rem = o.raw - o.n; });
+  let left = 25 - items.reduce((a,o) => a + o.n, 0);
+  items.slice().sort((a,b) => b.rem - a.rem).slice(0, left).forEach(o => o.n++);
+  return items.filter(o => o.n > 0);
+}
+
+function render(){
+  const sheet = document.getElementById('sheet');
+  sheet.innerHTML = ORDER.map(sec => {
+    const S = D[sec], a = alloc(sec);
+    const base = view === 'all' ? S.base : (view in S.years ? `CGL ${view} Tier-I, ${S.years[view]} sittings` : 'no complete sittings');
+    let qs = '', brk = '', chips = '', q = 1;
+    if (!a) {
+      for (let i = 1; i <= 25; i++) qs += `<span class="q other" aria-hidden="true"><span>${i}</span></span>`;
+      chips = `<p class="empty">No complete ${view} sittings for this section in the free sources: its figure questions were lost in extraction.</p>`;
+    } else a.forEach(o => {
+      const r = byId[o.id], cls = o.id === 'other' ? 'other' : BAND[r.b];
+      const name = o.id === 'other' ? 'Small topics' : r.n;
+      const on = o.id === sel ? ' on' : '';
+      brk += `<div class="${on.trim()}" style="grid-column:span ${o.n}" title="${esc(name)}">${esc(name)}</div>`;
+      for (let i = 0; i < o.n; i++, q++) qs += `<button class="q ${cls}${on}" data-t="${esc(o.id)}" aria-label="Question ${q}: ${esc(name)}"><span>${q}</span></button>`;
+      if (o.id !== 'other') chips += `<button class="chip${on}" data-t="${esc(o.id)}">${esc(name)} <b>${(view === 'all' ? r.s : r.y[view]).toFixed(1)}</b></button>`;
+    });
+    return `<div class="sec"><div class="sname"><h2>${esc(S.name)}</h2><p>${esc(base)} &middot; ${S.eff} effective topics</p></div>
+      <div class="body"><div class="qs">${qs}</div><div class="brk">${brk}</div><div class="chips">${chips}</div></div></div>`;
+  }).join('');
+  fitBrackets();
+  detail();
+}
+
+function fitBrackets(){
+  document.querySelectorAll('.brk div').forEach(d => { d.style.color = ''; if (d.scrollWidth > d.clientWidth + 1) d.style.color = 'transparent'; });
+}
+
+function detail(){
+  const r = byId[sel], el = document.getElementById('detail');
+  if (!r) { el.hidden = true; return; }
+  el.hidden = false;
+  const S = D[r.sec];
+  const years = Object.keys(r.y).sort();
+  const max = Math.max(...years.map(y => r.y[y]), r.s, 0.1);
+  const pos = r.p < 0.25 ? 'near the start of the section' : r.p < 0.6 ? 'mid-section' : 'near the end of the section';
+  el.innerHTML = `<div><p class="dname"></p><div class="big">${r.s.toFixed(2)} <span style="font-size:.45em">of 25</span></div>
+      <p style="margin:8px 0 0;color:var(--muted)">per sitting, 90% interval ${r.lo} to ${r.hi}</p></div>
+    <div><ul class="facts">
+      <li><span class="k">Appeared</span><span>${r.k} of ${r.N} sittings</span></li>
+      <li><span class="k">Pattern</span><span>${esc(BANDTXT[r.b] || r.b)}</span></li>
+      <li><span class="k">Where</span><span>Usually ${pos}</span></li>
+      <li><span class="k">By year</span><span style="flex:1;display:grid;gap:4px">${years.map(y => `<span class="yr"><span>${y}</span><span class="bar"><i style="width:${(r.y[y] / max * 100).toFixed(0)}%"></i></span><span class="v">${r.y[y].toFixed(2)}</span></span>`).join('')}</span></li>
+    </ul><p style="margin:10px 0 0"><code></code></p></div>`;
+  el.querySelector('.dname').textContent = `${r.n} (${S.name})`;
+  el.querySelector('code').textContent = `trinity id ${r.id}`;
+}
+
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-t]');
+  if (t && t.dataset.t !== 'other') { sel = t.dataset.t; render(); return; }
+  const v = e.target.closest('[data-v]');
+  if (v) { view = v.dataset.v; document.querySelectorAll('[data-v]').forEach(b => b.setAttribute('aria-pressed', String(b === v))); render(); }
+});
+const ro = new ResizeObserver(fitBrackets); ro.observe(document.body);
+render();
+}
+</script>

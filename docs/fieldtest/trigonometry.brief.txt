@@ -1,0 +1,39 @@
+TRINITY BRIEF | Trigonometric ratio | id qa.trig.ratios | intent notes | matched "trigonometry"
+BERNOULLI (what past sittings contained; retrospective, never a forecast)
+  radar: About 2.2 of 25 Quantitative Aptitude questions per sitting (90% interval 1.75 to 2.59), present in 18 of 20 sittings; about the same count every sitting (a fixed slot in the setter's template); usually near the end of the section. It moved between years: 1.77 per 25 in 2016, 2.96 in 2017. Base: CGL 2016-17 Tier-I, 20 sittings.
+  ledger: qa.trig.ratios | 2.19/25 [1.75,2.59] | in 18/20 sittings | fixed-slot (D=0.6) | pos~0.68 | repeat=0.0 | lev=2.42 | base: CGL 2016-17 Tier-I, 20 sittings
+  syllabus: listed since the 2010 notice; no removal recorded through the 2026 notice
+  options: loose: estimation and elimination usually separate the right option (median nearest wrong option 33% from the key)
+FERMAT (cover these cells in this order; path length 6)
+  1. [0,0] Core premise: State the idea cleanly: the definition, the one rule or formula that carries most of these questions, and the form the question takes in this paper.
+     question forms: sin / cos / sin cos / cos sin / sin sin (42%); tan / tan tan / sec / sec tan / acute (32%); cosec / cot / tan cot / sec / cosec cot (26%)
+  2. [0,-1] Usual mistake: Name the most common way candidates lose this mark and the 5-second check that prevents it.
+  3. [-1,-1] Setter's traps: Use the real options in the evidence: say which slip each wrong option rewards (wrong base, unit, partial step, sign, look-alike word) and how to spot it before computing.
+     evidence item 1 [CGL 2016 Tier-2, id cgl-2016-t2-pi-20170112-morning-qa-h2c32f640]: If x = cosecθ - sinθ and y = secθ - cosθ, then the relation between x and y is
+       A) x 2 + y 2 + 3 =1  B) x 2 y 2 (x 2 + y 2 +3)=1  C) x 2 (x 2 + y 2 - 5)=1  D) ) y 2 (x 2 + y 2 - 5)=1  | key B
+     evidence item 2 [CGL 2016 Tier-1, id cgl-2016-t1-20160906-qa-q071]: If cosx = siny and cot ( x-40°) = tan (50°-y), then the value of x and y are ; cos x = sin y cot (x-40°) = tan ( 50° - y) x y ‍
+       A) x = 70°, y = 20°  B) x = 75°, y = 15°  C) x = 85°, y = 5°  D) x = 80°, y = 10°  | key C
+  4. [1,1] Borrowed shortcut: Give a shortcut borrowed from another topic that cuts time per question, shown on one example.
+     borrow from: Circle (chords, tangents, angles subtended, common tangents); Triangle and its various kinds of centres
+  torque: fixed slot: the template barely moves, so precision on the known form pays; its count moved between 2016 and 2017: the setter rotates it; loose options: estimation separates the key, so a shortcut beats full working
+PAST QUESTIONS (real items, recorded keys) (the source flattens exponents: 'x 2' means x squared)
+  Q1 [CGL 2017 Tier-1, 2017-08-08, id cgl-2017-t1-20170808-q071]
+     What is the simplified value of 1 + tan A tan (A/2)?
+     A) sin A/2  B) cos A  C) sec A  D) sin A
+     Recorded key: C
+  Q2 [CGL 2017 Tier-1, 2017-08-08, id cgl-2017-t1-20170808-q169]
+     What is the simplified value of sin 2 (90 – θ) – [{sin(90 – θ)sin θ}/tan θ]?
+     A) 1  B) cosec θ  C) 0  D) cos θ
+     Recorded key: C
+FOURIER
+  OUTPUT CONTRACT (notes): a revision handout in heavy markdown.
+# <Topic>
+> Exam radar: Bernoulli's radar in one plain sentence.
+## 1. Core idea  (first route cell)
+## 2. Rules and formulas: a table | Rule | When to use | Example |
+## Then one section per remaining route cell, in route order, titled with the cell name.
+## Previous-year questions: each real item with options, recorded key and a solution in 3 lines or fewer.
+## 60-second recap: 5 bullets.
+> Quick tip: one line.
+Tables over paragraphs. Bold the rule that carries most marks. About 700 words unless asked for more.
+  Stance (Esidisi): treat the request as your own appetite, so the answer is complete and exact rather than polite. Write for disciplined aspirants: ranked, scheduled, marks first. If something in the material is genuinely striking (an elegant shortcut, a strange fact), give it one sentence of appreciation. Mention Bernoulli's numbers once, as past-sitting rates ("in 2016-17 sittings"), never as a forecast. Past questions keep their recorded keys; if a key is missing, say so and solve it. Label anything you invent as "Practice (not from a past paper)". Match the user's language. Do not use em dashes.
