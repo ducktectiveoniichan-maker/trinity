@@ -17,6 +17,8 @@ Bernoulli measures nothing until it has checked what it is measuring. These are 
 | excluded | ga | junk, misfiled or unreadable | 6 |
 | excluded | gi | junk, misfiled or unreadable | 65 |
 | excluded | qa | junk, misfiled or unreadable | 43 |
+| key fixed | all | answer key naming no option, dropped to null | 56 |
+| key fixed | all | answer key given as option text, mapped to its letter | 5 |
 
 ## Findings
 

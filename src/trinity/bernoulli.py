@@ -34,7 +34,7 @@ def radar(rec: dict) -> str:
                 "A gap in the sample, not proof that SSC never asks it.")
     band = BAND_WORDS.get(tel["band"], tel["band"]).format(wp=round(tel["when_present"]))
     line = (f"About {tel['slots_per_25']:.1f} of 25 {M.SECTIONS.get(tel['section'], tel['section'])} questions per "
-            f"sitting (90% interval {tel['ci90'][0]} to {tel['ci90'][1]}), present in {tel['sittings_present']} of "
+            f"sitting (90% interval {tel['ci90'][0]:.2f} to {tel['ci90'][1]:.2f}), present in {tel['sittings_present']} of "
             f"{tel['n_sittings']} sittings; {band}; usually {where(tel['position'])}.")
     by = tel.get("by_year") or {}
     if len(by) == 2:

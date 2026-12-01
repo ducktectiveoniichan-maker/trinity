@@ -4,8 +4,15 @@ build-backend = "hatchling.build"
 
 [project]
 name = "trinity-mcp"
-version = "0.1.0"
-description = "MCP server that gives any LLM SSC CGL ground truth: Bernoulli measures, Fermat routes, Fourier synthesises."
+version = "0.2.0"
+description = "A mini engine dedicated to fetching SSC CGL study topics in a notes-friendly format for aspirants, running on measured CGL data."
+authors = [{ name = "Akhileshuvar" }]
+keywords = ["mcp", "model-context-protocol", "ssc-cgl", "exam-preparation", "study-notes"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Education",
+  "Intended Audience :: Education",
+]
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = ["mcp>=2.3,<3"]
@@ -13,6 +20,9 @@ dependencies = ["mcp>=2.3,<3"]
 [project.optional-dependencies]
 build = ["numpy>=1.26", "scikit-learn>=1.4"]
 test = ["pytest>=8", "anyio>=4"]
+
+[project.urls]
+Repository = "https://github.com/ducktectiveoniichan-maker/trinity"
 
 [project.scripts]
 trinity = "trinity.server:main"

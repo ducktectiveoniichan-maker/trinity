@@ -29,7 +29,8 @@ The runtime needs only the `mcp` package. All arithmetic heavier than a dictiona
 | `coupling` | Spearman correlation of per-sitting counts between topics, permutation-tested, computed only within complete 2016 sittings so that a template change between years or a missing figure cannot pose as a slot swap. |
 | `repeat_rate`, `recurring` | Near-duplicate stems plus options across different sittings (character 4-6 gram TF-IDF, cosine 0.85 or more, instruction boilerplate removed). |
 | `option_geometry` | Median relative distance from the key to the nearest wrong option, on numeric options. Tight (10% or less) means estimation lands on a trap. |
-| `archetypes` | NMF over question stems inside a topic: the forms the setter rotates through. |
+| `archetypes` | NMF over question stems inside a topic, after stripping domain boilerplate (india, constitution, which, among and the like): word clusters, never presented as categories. |
+| `joints` | Rule-based structural buckets where a topic has them (Polity: Articles & Schedules; Parliament; Executive; Amendments & Fundamental Rights/Duties; Constitutional Bodies & Judiciary). Shares appear only in the Ledger; the notes see the bucket names alone. |
 | `similar` | Topics in other subsections with the closest vocabulary, for lateral cells. |
 | `leverage` | Own slots plus prerequisite-graph descendants' slots, halved per hop. |
 | `drift` | 2011 OMR share against 2016-17 share. Weak evidence: the 2011 scans lost figures and fused columns. |
@@ -51,15 +52,24 @@ Every cell carries evidence from the ledger: real options for the traps, archety
 
 ## Fourier: the synthesis
 
-Trinity cannot write into a model's hidden reasoning. It can only place text in the model's context, through four channels MCP defines:
+Trinity cannot write into a model's hidden reasoning. It places text in the model's context through the channels MCP defines: server instructions (sent at connection), tool descriptions, tool results and prompts. Every brief is a tool result with numbered blocks:
 
-| Channel | What Trinity puts there |
-|---|---|
-| Server instructions (sent at connection) | What Trinity is, call `fourier_brief` first, Esidisi's stance. |
-| Tool descriptions | When each tool applies, in plain words, so small models choose correctly. |
-| Tool results | The brief: ledger lines, the route with evidence, real items, and the output contract. |
-| Prompts | The same brief inside a user message, for models that cannot call tools. |
+| Block | Holds | Feeds |
+|---|---|---|
+| LEDGER | radar, syllabus, clustering, year shift, coupling, joints, option geometry | the Ledger channel and the notes' judgement |
+| ROUTE | Fermat's cells, each with its evidence and the section it belongs in | Channel 1 sections |
+| PAST QUESTIONS | real items with recorded keys | Previous-year questions |
+| WEB CHECK | searches for the client's own web search, with rules | the Fresh check row and Sources |
+| RENDER | the skeleton, pre-filled where the data decides, plus the lenses and the voice | the output, verbatim |
 
-The stance (Esidisi): the request is the model's own appetite, so the answer is complete and exact; written for disciplined aspirants (ranked, scheduled, marks first); the ledger is quoted once, sideways, as past rates; something genuinely striking earns one sentence of appreciation; past keys stay as recorded; anything invented is labelled practice.
+The overview and plan briefs carry LEDGER, WEB CHECK and RENDER only; their tables arrive pre-filled.
 
-The design bet for free models: the weaker the model, the more the server must carry. One call returns everything; outputs are short, structured lines rather than nested JSON; the route length (`depth`) scales the work to the model.
+**Two channels.** Channel 1 is the study notes in fixed numbered sections. Channel 2 is the Ledger: Syllabus, Clustering, Coupling, Joints and Fresh check, then candid commentary in the past tense. See [`OUTPUT_SPEC.md`](OUTPUT_SPEC.md).
+
+**Pre-filled lines.** Anything the data determines (title, radar sentence, ledger readings, overview and plan tables) is rendered by the server and copied verbatim, so it is identical across models and runs. Field tests showed small models drifting exactly where the skeleton left room: titles, raw word clusters, decimals. Pre-filling removed that room.
+
+**Web check.** The ledger ends in 2017. Each brief names the searches that cover later years (recent exam analyses, a dated recent question, fact verification for General Awareness, the official notice) and the rules for using them: official over coaching, secondary labels, citations, recorded keys untouched, disagreements shown with both sides.
+
+**The stance (Esidisi).** The request is the model's own appetite, so the notes are exact and complete rather than polite. Channel 2 is where the voice lives: candid, specific, addressed to the numbers. One sentence of Channel 1 may say what is genuinely elegant about the topic.
+
+**Small models.** The weaker the model, the more the server must carry: one call returns everything, outputs are short structured lines, and `depth` scales the route to the model.

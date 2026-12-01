@@ -1,0 +1,80 @@
+TRINITY  |  SSC CGL study engine  |  prepared by Akhileshuvar
+Brief: whole exam  |  intent: overview
+
+[1] LEDGER  (measured on real past papers; retrospective, never a forecast)
+    pattern    CGL 2026 Tier-I: 100 questions, 200 marks, 60 minutes, 15 minutes per subject (20 minutes for scribes), -0.5 per wrong answer (36 seconds a question)
+    syllabus   revised format from CGL 2010; CBT from 2016; two tiers from 2022; sectional timers and Paper-III restored in 2026; no Tier-I topic removed in any recorded notice
+    General Intelligence & Reasoning [CGL 2016 Tier-I, 16 sittings]
+        bank first  Analogy 3.33, Classification 3.27, Coding-decoding 2.22, Series 2.15
+        swings      Number series 0.37 (lottery, dispersion 1.38), Ranking, ages and calendar 1.02 (steady, dispersion 0.61)
+    Quantitative Aptitude [CGL 2016-17 Tier-I, 20 sittings]
+        bank first  Trigonometry 2.19, Profit and loss 1.97, Data interpretation 2.44, Triangles 2.31
+        swings      Pie charts 0.59 (lottery, dispersion 3.22), Simplification 0.71 (lottery, dispersion 1.76), Percentage 1.73 (lottery, dispersion 1.32)
+    English Comprehension [CGL 2016-17 Tier-I, 30 sittings]
+        bank first  Sentence improvement 3.85, One-word substitution 2.63, Error spotting 2.60, Idioms and phrases 2.56
+        swings      Cloze test 1.17 (block, dispersion 3.97), Reading comprehension 2.17 (block, dispersion 2.94), Para jumbles 0.80 (lottery, dispersion 1.25)
+    General Awareness [CGL 2016-17 Tier-I, 32 sittings]
+        bank first  General science 7.01, Geography 3.07, History 2.22, Polity 2.04
+        swings      Current affairs 1.96 (steady, dispersion 1.12), Environment 1.23 (steady, dispersion 0.98), Static GK 0.85 (steady, dispersion 0.84)
+    trap zones
+        Reading comprehension: all-or-nothing block: about 5 questions on one passage (present in 13 of 30 sittings, 5.02 when present)
+        Cloze test: all-or-nothing block: about 5 questions on one passage (present in 7 of 30 sittings, 5.00 when present)
+        Analogy: close options: approximate working picks a planted near-miss (nearest wrong option a median 7% from the key, 28 items)
+        Classification: recurring material: the setter reused items (38% of items recurred across sittings)
+        Data interpretation: close options: approximate working picks a planted near-miss (nearest wrong option a median 8% from the key, 38 items)
+        Coding-decoding: close options: approximate working picks a planted near-miss; recurring material: the setter reused items (nearest wrong option a median 6% from the key, 12 items; 44% of items recurred across sittings)
+        Series: close options: approximate working picks a planted near-miss (nearest wrong option a median 6% from the key, 17 items)
+    shifts     2016 to 2017, per 25: Reading comprehension 3.62 to 0.00; Sentence improvement 5.08 to 2.01; Cloze test 0.00 to 2.92; Current affairs 1.11 to 3.22; Para jumbles 0.00 to 2.01; Geography 3.84 to 1.93
+    trades     inside 2016 sittings: Reading comprehension vs Fill in the blanks (rho -0.99); Environment vs Geography (rho -0.63); General science vs Sports (rho -0.62); Current affairs vs Static GK (rho -0.53)
+    marking    blind guess +0.125, one option out +0.333, two out +0.75 expected marks
+    joints     variation has entered through the English passage type (comprehension to cloze), the share of advanced maths in Quant (algebra and trigonometry up in 2017) and figure items in Reasoning
+    tap        any topic directly: fourier_brief with an id from trinity://topics
+
+[2] WEB CHECK  (run with your web search; the ledger ends in 2017)
+    a. "SSC CGL 2026 Tier 1 exam analysis topic wise"  ->  Fresh check row: what the 2025 and 2026 shifts emphasised (secondary)
+    b. "SSC CGL 2026 notice site:ssc.gov.in"  ->  official dates, pattern and vacancy changes since this ledger was built
+    rules: official (ssc.gov.in) outranks coaching sites; label coaching counts and memory-based questions "secondary"; cite every URL under Sources; never change a recorded key; where the web and the ledger disagree, show both and say which is measured; no web search available: write "not run" in Fresh check.
+
+[3] RENDER  (fill this skeleton exactly: replace every <...>, keep every heading, table and line in order)
+    # SSC CGL Tier-I: focus areas, traps and a short guide
+    > **What this is.** A map of the Tier-I paper measured on real past sittings. <one sentence on the base>.
+
+    ## 1. Focus areas
+    | Section | Bank first | Swings |
+    |---|---|---|
+    <4 rows, one per section>
+
+    ## 2. Trap zones
+    | Topic | Trap | Evidence |
+    |---|---|---|
+    <5 to 7 rows>
+
+    ## 3. Short guide
+    1. <step>
+    <5 steps>
+
+    ---
+
+    ## Ledger
+    | Signal | Reading |
+    |---|---|
+    | Syllabus | <reading> |
+    | Template shifts | <reading> |
+    | Coupling | <reading> |
+    | Joints | <reading> |
+    | Fresh check | <reading> |
+
+    <commentary: 2 to 4 sentences>
+
+    **Sources**
+    1. <title>: <url>
+    <every web source used, numbered; if no search ran: "None: web search unavailable">
+
+    *Trinity, prepared by Akhileshuvar. Ledger: 3,930 real CGL questions, 2010-2017. Not a forecast.*
+
+    Three lenses, applied together, never as headings:
+      Scientific: every rule carries its reason in a few words; compute numbers, never recall them; units on every quantity; every claim traces to this brief or a cited source.
+      Biological: one idea per section; 3 to 6 rows per table or list; plain words before symbols; Recall tests only what the notes taught, in the same order; one study block, sized in the radar line.
+      Aesthetic: exactly the headings in the skeleton, in that order; one H1; no H3 or deeper; tables of 2 or 3 columns unless the skeleton says otherwise; bold only the key rule, question labels and keys; maths in plain Unicode (sin²θ, √3, ×, ÷, −), never LaTeX; the same decimal places within a column; no emoji, no exclamation marks, no opening or closing pleasantries, no em dashes.
+
+    Voice (Esidisi): take the request as your own appetite, so the notes are exact, complete and unhurried, never a polite rubric. Channel 1 is clean study material; one sentence of it may say what is genuinely elegant about the topic. Channel 2, the Ledger, is where the voice lives: candid commentary addressed to the numbers, first person allowed, sideways and specific. Past tense for the ledger ("has appeared in 18 of 20 sittings"), never "will appear". Match the user's language.
