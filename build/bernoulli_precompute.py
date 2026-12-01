@@ -669,6 +669,19 @@ memory = dict(
     counts=dict(items=len(items), live=len(LIVE), answered=sum(1 for x in LIVE if x.get("correct_answer")),
                 sittings={s: SECTIONS[s]["n_sittings"] for s in SECTIONS}),
 )
+def no_em_dash(v):
+    """Trinity's own metadata never carries em dashes (house style). Question text in items.jsonl.gz is left
+    exactly as the paper printed it."""
+    if isinstance(v, str):
+        return v.replace(" \u2014 ", ": ").replace("\u2014", "-")
+    if isinstance(v, list):
+        return [no_em_dash(x) for x in v]
+    if isinstance(v, dict):
+        return {k: no_em_dash(x) for k, x in v.items()}
+    return v
+
+
+memory = no_em_dash(memory)
 OUT.mkdir(parents=True, exist_ok=True)
 json.dump(memory, open(OUT / "memory.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
