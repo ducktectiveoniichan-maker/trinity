@@ -51,6 +51,40 @@ TOPIC.setdefault("ga.static_gk", {
     "notes": "Added by Trinity: not an official heading. Holds static facts that recur in GA.",
 })
 
+SHORT = {  # display names for notes and search queries; official labels stay in the ledger
+    "ck.computer_basics": "Computer basics", "en.antonyms": "Antonyms", "en.cloze": "Cloze test",
+    "en.comprehension": "Reading comprehension", "en.correct_english": "Correct English", "en.error_spotting": "Error spotting",
+    "en.fill_blanks": "Fill in the blanks", "en.idioms_phrases": "Idioms and phrases", "en.narration": "Narration",
+    "en.one_word_substitution": "One-word substitution", "en.para_jumbles": "Para jumbles",
+    "en.sentence_improvement": "Sentence improvement", "en.spellings": "Spellings", "en.synonyms": "Synonyms",
+    "en.voice": "Active and passive voice", "en.vocabulary": "Vocabulary", "en.grammar": "Grammar",
+    "ga.culture": "Art and culture", "ga.current_events": "Current affairs", "ga.economy": "Economy",
+    "ga.environment_society": "Environment", "ga.environment_society:environment": "Environment",
+    "ga.everyday_science": "General science", "ga.everyday_science:biology": "Biology",
+    "ga.everyday_science:chemistry": "Chemistry", "ga.everyday_science:physics": "Physics",
+    "ga.general_policy": "Government schemes", "ga.geography": "Geography", "ga.history": "History",
+    "ga.history:ancient": "Ancient history", "ga.history:medieval": "Medieval history", "ga.history:modern": "Modern history",
+    "ga.neighbouring_countries": "Neighbouring countries", "ga.polity": "Polity", "ga.scientific_research": "Science and technology",
+    "ga.sports": "Sports", "ga.static_gk": "Static GK", "gi.analogy": "Analogy", "gi.analysis": "Order and seating",
+    "gi.arithmetical_reasoning": "Ranking, ages and calendar", "gi.classification": "Classification",
+    "gi.coding_decoding": "Coding-decoding", "gi.embedded_figures": "Embedded figures", "gi.numerical_operations": "Missing number",
+    "gi.observation": "Figure counting", "gi.pattern_completion": "Pattern completion", "gi.pattern_folding": "Paper folding",
+    "gi.problem_solving": "Problem solving", "gi.relationship_concepts": "Blood relations", "gi.series": "Series",
+    "gi.series.number": "Number series", "gi.series.semantic": "Word order and letter-gap series",
+    "gi.space_orientation": "Direction sense", "gi.space_visualization": "Mirror images, cubes and dice",
+    "gi.statement_conclusion": "Statement and conclusion", "gi.syllogism": "Syllogism",
+    "gi.symbolic_operations": "Mathematical operations", "gi.venn_diagrams": "Venn diagrams", "gi.word_building": "Word building",
+    "qa.algebra.identities": "Algebra", "qa.averages": "Averages", "qa.data.pie_chart": "Pie charts",
+    "qa.data.tables_graphs": "Data interpretation", "qa.discount": "Discount", "qa.geometry.circle": "Circles",
+    "qa.geometry.quadrilaterals": "Quadrilaterals", "qa.geometry.triangle_centres": "Triangles", "qa.interest": "Interest",
+    "qa.interest.compound": "Compound interest", "qa.interest.simple": "Simple interest", "qa.mensuration": "Mensuration",
+    "qa.mixture_alligation": "Mixture and alligation", "qa.number_system": "Number system", "qa.percentage": "Percentage",
+    "qa.profit_loss": "Profit and loss", "qa.ratio_proportion": "Ratio and proportion", "qa.square_roots": "Simplification",
+    "qa.time_distance": "Time and distance", "qa.time_work": "Time and work", "qa.trig.heights_distances": "Heights and distances",
+    "qa.trig.ratios": "Trigonometry", "qa.trig.standard_identities": "Trigonometric identities",
+    "qa.simple_probability": "Probability", "qa.central_tendency": "Mean, median and mode", "qa.partnership": "Partnership",
+}
+
 SECTION_NAME = {"gi": "General Intelligence & Reasoning", "ga": "General Awareness",
                 "qa": "Quantitative Aptitude", "en": "English Comprehension",
                 "ck": "Computer Knowledge", "st": "Statistics", "fe": "Finance & Economics",
@@ -175,6 +209,16 @@ for x in Q:
         if r and not (r[1] == "qa.data.tables_graphs" and (orig or "").startswith("qa.data.")) \
                 and not (orig or "").startswith(r[1]):
             x["topic_id"], how, conf = r[1], "pattern_rule", "medium"
+    key, opts = x.get("correct_answer"), x.get("options")
+    if key and isinstance(opts, dict) and key not in opts:
+        norm = lambda v: re.sub(r"[^a-z0-9]+", "", str(v).lower())  # noqa: E731
+        hits = [k for k, v in opts.items() if norm(v) == norm(key)]
+        if len(hits) == 1:
+            x["correct_answer"], x["answer_note"] = hits[0], f"source gave the option text {key!r}; mapped to {hits[0]}"
+            relabel_log[("key", "mapped_text_to_letter")] += 1
+        else:
+            x["correct_answer"], x["answer_note"] = None, f"source key {key[:40]!r} names no option; dropped"
+            relabel_log[("key", "dropped_invalid")] += 1
     if JUNK.search(text):
         excluded = True
     if x.get("topic_id") is None:
@@ -325,6 +369,23 @@ def signature(r):
     return (stem(r) + " || " + " | ".join(" ".join(str(v).lower().split()) for v in vals))[:600]
 
 
+def structural_joints(tid: str, pool: list[dict]) -> list[dict]:
+    rules = JOINT_RULES.get(tid)
+    if not rules:
+        return []
+    hits = C.Counter()
+    example = {}
+    for r in pool:
+        t = (r.get("question_text") or "").lower()
+        name = next((nm for nm, pat in rules if re.search(pat, t)), "Other")
+        hits[name] += 1
+        example.setdefault(name, " ".join((r.get("question_text") or "").split())[:140])
+    total = sum(hits.values())
+    order = [nm for nm, _ in rules] + ["Other"]
+    return [{"name": nm, "n": hits[nm], "share": round(hits[nm] / total, 3), "example": example.get(nm)}
+            for nm in order if hits[nm]]
+
+
 REPEATS, REPEAT_RATE = C.defaultdict(list), {}
 for sec in ("gi", "ga", "qa", "en"):
     pool = [r for r in LIVE if r["section"] == sec and r["tier"] == "tier-1"]
@@ -377,6 +438,34 @@ STOP = set(ENGLISH_STOP_WORDS) | {
     "following", "question", "questions", "given", "select", "choose", "correct", "alternative", "alternatives",
     "option", "options", "answer", "find", "value", "button", "click", "corresponding", "word", "words", "sentence",
     "best", "appropriate", "indicate", "number", "numbers", "respectively", "equal", "true", "statement"}
+# Domain boilerplate: words every stem of a section carries, which tell the clustering nothing.
+STOP |= {"india", "indian", "constitution", "constitutional", "following", "which", "among", "under",
+         "known", "called"}
+
+# Structural joints: where a topic's questions actually attach, bucketed by rule rather than by word clusters.
+# First match wins. Add a topic here and its Joints row switches from word clusters to these buckets.
+JOINT_RULES = {
+    "ga.polity": [
+        ("Amendments & Fundamental Rights/Duties",
+         r"amendment|fundamental (right|dut)|right to |\bwrits?\b|quo.?warranto|certiorari|mandamus|habeas|"
+         r"prohibition|preventive detention|justiciable|51 ?a\b|guaranteed|heart and soul"),
+        ("Constitutional Bodies & Judiciary",
+         r"supreme court|high court|\bjudge|judiciary|judicial|jurisdiction|chief justice|attorney general|"
+         r"comptroller|auditor|\bcag\b|election commission|finance commission|public service commission|\bupsc\b|"
+         r"tribunal|niti|planning commission|national development council|commission|law officer|\bcourts?\b|"
+         r"interpret|provided in the constitution|constitutional bod"),
+        ("Executive / President & Governor",
+         r"president|governor|prime minister|chief minister|council of ministers|cabinet|executive|impeach|"
+         r"ordinance|pardon|supreme command|appoint|all india services"),
+        ("Parliament / Lok & Rajya Sabha",
+         r"parliament|lok sabha|rajya sabha|speaker|money bill|\bbill\b|session|quorum|motion|question hour|"
+         r"legislat|vidhan|anti.?defection|\bwhip\b|cut motion|token cut|secretariat|member"),
+        ("Articles & Schedules",
+         r"\barticle|schedule|\bpart [ivx]+|preamble|directive|emergency|federal|union|citizenship|residuary|"
+         r"adopted from|taken from|borrowed|sovereignty|welfare|local government|panchayat|municipal"),
+    ],
+}
+
 ARCH, SIMILAR = {}, {}
 by_topic = C.defaultdict(list)
 for r in LIVE:
@@ -607,6 +696,7 @@ for k in sorted(all_ids):
         tel["leverage"] = tel["slots_per_25"]
     rec = dict(
         id=k, name=(meta.get("name") or base) + (f" ({k.split(':')[1]})" if ":" in k else ""),
+        short=SHORT.get(k) or re.split(r"[(,/]", meta.get("name") or base)[0].strip(),
         section=meta.get("section") or base.split(".")[0], parent=base if ":" in k else None,
         official_labels=meta.get("official_labels") or [], first_listed=meta.get("first_listed"),
         added_or_named_in=added_in.get(base), removed_in=removed_in.get(base), last_notice=LAST_NOTICE,
@@ -616,6 +706,7 @@ for k in sorted(all_ids):
         telemetry=tel, tier2_2016=TIER2.get(base) if ":" not in k else None,
         drift=DRIFT.get(base) if ":" not in k else None,
         archetypes=ARCH.get(base, []) if ":" not in k else [],
+        joints=structural_joints(base, [x for x in LIVE if x["topic_id"] == base]) if ":" not in k else [],
         similar=SIMILAR.get(base, []) if ":" not in k else [],
         coupling=COUPLING.get(base, []) if ":" not in k else [],
         prerequisites=parents.get(base, []), unlocks=kids.get(base, []), related=related_out.get(base, []),
@@ -686,7 +777,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 json.dump(memory, open(OUT / "memory.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
 KEEP = ("id", "year", "tier", "paper", "date", "shift", "section", "topic_id", "facet", "question_text", "options",
-        "correct_answer", "answer_source", "source_url", "has_figure", "q_no", "paper_id", "tag_confidence",
+        "correct_answer", "answer_note", "answer_source", "source_url", "has_figure", "q_no", "paper_id", "tag_confidence",
         "relabel_method", "excluded", "extraction_method")
 with gzip.open(OUT / "items.jsonl.gz", "wt", encoding="utf-8") as f:
     for x in items:
@@ -703,6 +794,10 @@ lines = ["# Bernoulli's audit of the source dataset", "",
 for k, v in sorted(relabel_log.items()):
     if k[0] == "excluded":
         lines.append(f"| excluded | {k[1]} | junk, misfiled or unreadable | {v} |")
+    elif k[0] == "key":
+        what = ("answer key given as option text, mapped to its letter" if k[1] == "mapped_text_to_letter"
+                else "answer key naming no option, dropped to null")
+        lines.append(f"| key fixed | all | {what} | {v} |")
     else:
         lines.append(f"| relabelled | {k[1]} | {k[2]} | {v} |")
 g = audit["ga_keyword_tagger_agreement"]

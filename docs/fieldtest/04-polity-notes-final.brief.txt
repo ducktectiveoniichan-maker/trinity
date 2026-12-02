@@ -1,0 +1,106 @@
+TRINITY  |  SSC CGL study engine  |  prepared by Akhileshuvar
+Brief: Polity (ga.polity), General Awareness  |  intent: notes  |  matched "polity"
+
+[1] LEDGER  (Channel 2 source: measured on real past papers; retrospective, never a forecast)
+    radar      About 2.0 of 25 General Awareness questions per sitting (90% interval 1.87 to 2.20), present in 32 of 32 sittings; about the same count every sitting (a fixed slot in the setter's template); usually mid-section. Base: CGL 2016-17 Tier-I, 32 sittings.
+    syllabus   listed since the 2010 notice; no removal recorded through the 2026 notice; 2026 Tier-I gives 15 minutes per section (36 seconds a question)
+    clustering appeared in 32 of 32 sittings; 2.04/25 [1.87, 2.20]; fixed-slot (dispersion 0.16); mid-section
+    by year    2016: 2.00/25, 2017: 2.09/25
+    coupling   moved with Economy (rho 0.46); closest wording: Economy, History
+    joints     word clusters in past stems (not categories): india, president, state (49%, 2011, 2016, 2017); constitution, indian, india (31%, 2011, 2016, 2017); sabha, lok, members (20%, 2011, 2016, 2017); 7% of items recurred across sittings, e.g. "Which article of Indian constitution has the provision for National Emergency?"
+
+[2] ROUTE  (Fermat: 4 cells, path length 3; each line says where it goes)
+    1. [0,0] Core premise  ->  section 1, Core idea
+       task: State the idea cleanly: the definition, the one rule or formula that carries most of these questions, and the form the question takes in this paper.
+       word clusters in past stems: india, president, state (49%); constitution, indian, india (31%); sabha, lok, members (20%)
+    2. [0,-1] Usual mistake  ->  section 4, Traps
+       task: Name the most common way candidates lose this mark and the 5-second check that prevents it.
+    3. [-1,-1] Setter's traps  ->  section 4, Traps
+       task: Use the real options in the evidence: say which slip each wrong option rewards (wrong base, unit, partial step, sign, look-alike word) and how to spot it before computing.
+       evidence 1: What is the total strength of the Rajya Sabha?  |  A) 250  B) 260  C) 270  D) 280  |  key A  (CGL 2016 Tier-1, id cgl-2016-t1-20160908-evening-ga-q046)
+       evidence 2: Which article of Indian constitution has the provision for National Emergency?  |  A) Article 350  B) Article 352  C) Article 312  D) Article 280  |  key B  (CGL 2017 Tier-1, id cgl-2017-t1-20170810-ga-q129)
+    4. [-1,0] Why the setter asks it  ->  Ledger, Clustering row and commentary
+       task: Explain what this item tests from the setter's side, using Bernoulli's slot, position and repeat numbers.
+       recurring: "Which article of Indian constitution has the provision for National Emergency?" (3 sittings, 2017)
+       recurring: "What is the minimum age for membership to Rajya Sabha ?" (2 sittings, 2016)
+    torque: facts topic: anchors and look-alike options matter more than shortcuts; fixed slot: the template barely moves, so precision on the known form pays; moves with another topic inside the section
+
+[3] PAST QUESTIONS  (real items, recorded keys)
+    Q1  CGL 2017 Tier-1, 2017-08-08  (id cgl-2017-t1-20170808-ga-q028)
+        Whose recommendation is mandatory to impeach the President of India from his office before the completion of his/her term?
+        A) The Prime Minister  B) The Speaker of the Lok Sabha  C) The Chief Justice of India  D) The two houses of the parliament
+        recorded key: D
+    Q2  CGL 2017 Tier-1, 2017-08-08  (id cgl-2017-t1-20170808-ga-q128)
+        How many Fundamental Duties are mentioned in Indian constitution?
+        A) Five  B) Seven  C) Nine  D) Eleven
+        recorded key: D
+
+[4] WEB CHECK  (run with your web search; the ledger ends in 2017)
+    a. "SSC CGL 2026 Tier 1 exam analysis general awareness topic wise"  ->  Fresh check row: recent per-shift counts for this topic (coaching analyses, secondary)
+    b. "SSC CGL 2025 Tier 1 Polity question asked shift"  ->  one dated recent question for the previous-year section, marked memory-based
+    c. "Polity facts SSC CGL 2026"  ->  verify every fact the notes state; prefer government, official or encyclopedic sources
+    rules: official (ssc.gov.in) outranks coaching sites; label coaching counts and memory-based questions "secondary"; cite every URL under Sources; never change a recorded key; where the web and the ledger disagree, show both and say which is measured; no web search available: write "not run" in Fresh check.
+
+[5] RENDER  (fill this skeleton: replace every <...>; every line without <...> is final, copy it exactly)
+    # Polity
+    > **Exam radar.** Polity appeared in 32 of 32 CGL 2016-17 Tier-I sittings, about 2.0 of 25 General Awareness questions each, a fixed slot, mid-section. Study block: about 25 minutes.
+
+    ## 1. Core idea
+    <2 to 4 sentences from first principles; one analogy line if the route sends [1,0] here>
+
+    ## 2. Rules
+    | Fact | Where it sits | How it is asked |
+    | --- | --- | --- |
+    <3 to 6 rows; bold the single highest-yield one>
+
+    ## 3. Method
+    1. <step>
+    2. <step>
+    3. <step>
+    <3 to 5 steps>
+    Shortcut: <one line, only if routed>
+    Next level: <one line, only if routed>
+
+    ## 4. Traps
+    | Trap | How it shows up | 5-second check |
+    | --- | --- | --- |
+    <3 to 5 rows, built on the real options>
+
+    ## 5. Previous-year questions
+    **Q1.** <question> (<exam>, <date>)
+    A) <..>  B) <..>  C) <..>  D) <..>
+    **Key: <letter>** (recorded). <solution in 1 to 3 lines>
+    <every real item; then one dated recent item from the web check, marked "memory-based, secondary", if found>
+
+    ## 6. Recall
+    | Prompt | Answer |
+    | --- | --- |
+    <5 rows testing sections 1 to 4, in that order; never the ledger numbers>
+
+    Revisit: day 1, day 3, day 7.
+
+    ---
+
+    ## Ledger
+    | Signal | Reading |
+    | --- | --- |
+    | Syllabus | Listed since the 2010 notice; no removal recorded through the 2026 notice. 2026 Tier-I: 15 minutes per section, 36 seconds a question. |
+    | Clustering | Appeared in 32 of 32 sittings, 2.04 per 25 (90% interval 1.87 to 2.20); a fixed slot, mid-section. |
+    | Coupling | Moved with Economy (ρ 0.46); closest wording: Economy, History. |
+    | Joints | Word clusters in past stems: india, president, state (49%); constitution, indian, india (31%); sabha, lok, members (20%). 7% of its items recurred across sittings. |
+    | Fresh check | <1 or 2 sentences from the web check, numbers labelled secondary> |
+
+    <commentary: 2 to 4 sentences>
+
+    **Sources**
+    1. <title>: <url>
+    <every web source used, numbered; if no search ran: "None: web search unavailable">
+
+    *Trinity, prepared by Akhileshuvar. Ledger: 3,930 real CGL questions, 2010-2017. Not a forecast.*
+
+    Three lenses, applied together, never as headings:
+      Scientific: every rule carries its reason in a few words; compute numbers, never recall them; units on every quantity; every claim traces to this brief or a cited source.
+      Biological: one idea per section; 3 to 6 rows per table or list; plain words before symbols; Recall tests only what the notes taught, in the same order; one study block, sized in the radar line.
+      Aesthetic: exactly the headings in the skeleton, in that order; one H1; no H3 or deeper; tables of 2 or 3 columns unless the skeleton says otherwise; bold only the key rule, question labels and keys; maths in plain Unicode (sin²θ, √3, ×, ÷, −), never LaTeX; the same decimal places within a column; no emoji, no exclamation marks, no opening or closing pleasantries, no em dashes.
+
+    Voice (Esidisi): take the request as your own appetite, so the notes are exact, complete and unhurried, never a polite rubric. Channel 1 is clean study material; one sentence of it may say what is genuinely elegant about the topic. Channel 2, the Ledger, is where the voice lives: candid commentary addressed to the numbers, first person allowed, sideways and specific. Past tense for the ledger ("has appeared in 18 of 20 sittings"), never "will appear". Match the user's language.

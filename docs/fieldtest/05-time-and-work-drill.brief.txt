@@ -1,0 +1,92 @@
+TRINITY  |  SSC CGL study engine  |  prepared by Akhileshuvar
+Brief: Time and work (qa.time_work), Quantitative Aptitude  |  intent: drill  |  matched "time and work"
+
+[1] LEDGER  (Channel 2 source: measured on real past papers; retrospective, never a forecast)
+    radar      About 1.0 of 25 Quantitative Aptitude questions per sitting (90% interval 0.89 to 1.14), present in 18 of 20 sittings; about the same count every sitting (a fixed slot in the setter's template); usually near the start of the section. Base: CGL 2016-17 Tier-I, 20 sittings.
+    syllabus   listed since the 2010 notice; no removal recorded through the 2026 notice; 2026 Tier-I gives 15 minutes per section (36 seconds a question)
+    clustering appeared in 18 of 20 sittings; 1.03/25 [0.89, 1.14]; fixed-slot (dispersion 0.12); near the start of the section
+    by year    2016: 1.07/25, 2017: 0.95/25
+    coupling   builds on Ratio and proportion; closest wording: Percentage, Time and distance
+    joints     word clusters in past stems (not categories): days, piece, work (53%, 2010, 2011, 2012, 2016, 2017); complete, work, job (47%, 2010, 2011, 2012, 2016, 2017); 12% of items recurred across sittings, e.g. "A and B together can do a piece of work in 36 days, B and C together can do it in 24 da..."; share 4% in 2011 vs 4% in 2016-17 (weak: 2011 scans); Tier-II 2016 share 6%
+    notation   the source flattens exponents in stems and options: "x 2" means x², "a 3" means a³
+    options    mixed: estimate first, then verify the last digit or unit (nearest wrong option a median 17% from the key)
+
+[2] ROUTE  (Fermat: 4 cells, path length 4; each line says where it goes)
+    1. [0,-1] Usual mistake  ->  section 2, the trap column
+       task: Name the most common way candidates lose this mark and the 5-second check that prevents it.
+    2. [-1,-1] Setter's traps  ->  section 1 distractors and section 2 trap column
+       task: Use the real options in the evidence: say which slip each wrong option rewards (wrong base, unit, partial step, sign, look-alike word) and how to spot it before computing.
+       evidence 1: A and B can together do a piece of work in 10 days. If A works with twice of his efficiency and B works with an efficiency 1/3rd less than his efficiency, then the work gets completed in 6 days. In how many days can A and B do the work alone respectively?  |  A) 40/3, 40  B) 20/3, 20  C) 30, 20/3  D) 50/3, 25  |  key A  (CGL 2017 Tier-1, id cgl-2017-t1-20170812-q052)
+       evidence 2: A can do a work in 8 days, B can do the same work in 10 days and C can do the same work in 12 days. If all three of them do the same work together and they are paid Rs 7400, then what is the share (in Rs) of B?  |  A) 2600  B) 3000  C) 2400  D) 2000  |  key C  (CGL 2017 Tier-1, id cgl-2017-t1-20170810-q252)
+    3. [-1,1] Setter's rotation  ->  section 1, one rotated form, and the Ledger Joints row
+       task: Show the variants the setter rotates through (archetypes and year shifts in evidence) and how to recognise each from its first line.
+       by year: 2016: 1.07, 2017: 0.95
+       word clusters by year: days, piece, work (2010, 2011, 2012, 2016, 2017); complete, work, job (2010, 2011, 2012, 2016, 2017)
+       drift: share 4% in 2011 vs 4% in 2016-17 (weak: the 2011 OMR scans lost figure items and fused columns)
+    4. [0,1] Harder version  ->  section 1, the last practice items
+       task: Give the next step up: the same idea with one more layer, as a worked mini-example.
+       tier2 share 2016: 0.058
+    torque: fixed slot: the template barely moves, so precision on the known form pays; has prerequisites: a weak base topic breaks this one
+
+[3] PAST QUESTIONS  (real items, recorded keys)
+    Q1  CGL 2017 Tier-1, 2017-08-08  (id cgl-2017-t1-20170808-q052)
+        Raman can do a work in 5 days, Jatin can do the same work in 7 days and Sachin can do the same work in 9 days. If they do the same work together and they are paid Rs 2860, then what is the share (in Rs) of Raman?
+        A) 1260  B) 700  C) 900  D) 870
+        recorded key: A
+    Q2  CGL 2017 Tier-1, 2017-08-08  (id cgl-2017-t1-20170808-q152)
+        A is 1.5 times efficient than B therefore takes 8 days less than B to complete a work. If A and B work on alternate days and A works on first day, then in how many days the work will be completed?
+        A) 17  B) 19  C) 19.5  D) 21
+        recorded key: B
+
+[4] WEB CHECK  (run with your web search; the ledger ends in 2017)
+    a. "SSC CGL 2026 Tier 1 exam analysis quantitative aptitude topic wise"  ->  Fresh check row: recent per-shift counts for this topic (coaching analyses, secondary)
+    b. "SSC CGL 2025 Tier 1 Time and work question asked shift"  ->  one dated recent question for the previous-year section, marked memory-based
+    rules: official (ssc.gov.in) outranks coaching sites; label coaching counts and memory-based questions "secondary"; cite every URL under Sources; never change a recorded key; where the web and the ledger disagree, show both and say which is measured; no web search available: write "not run" in Fresh check.
+
+[5] RENDER  (fill this skeleton: replace every <...>; every line without <...> is final, copy it exactly)
+    # Time and work: practice drill
+    > **Exam radar.** Time and work appeared in 18 of 20 CGL 2016-17 Tier-I sittings, about 1.0 of 25 Quantitative Aptitude questions each, a fixed slot, near the start of the section. Time target: 5 questions in 3:00 at the 2026 pace.
+
+    ## 1. Practice
+    Practice (not from a past paper), easy to hard.
+
+    **P1.** <question>
+    A) <..>  B) <..>  C) <..>  D) <..>
+    <5 items, distractors built from the trap evidence>
+
+    ## 2. Answers
+    | # | Key | Working and the trap in the distractors |
+    | --- | --- | --- |
+    <5 rows>
+
+    ## 3. Previous-year questions
+    <real items with recorded keys; one dated recent item from the web check, marked "memory-based, secondary", if found>
+
+    ## 4. Score yourself
+    | Correct | Next step |
+    | --- | --- |
+    <3 rows: full marks, one or two wrong, more>
+
+    ---
+
+    ## Ledger
+    | Signal | Reading |
+    | --- | --- |
+    | Clustering | Appeared in 18 of 20 sittings, 1.03 per 25 (90% interval 0.89 to 1.14); a fixed slot, near the start of the section. |
+    | Joints | Word clusters in past stems: days, piece, work (53%); complete, work, job (47%). 12% of its items recurred across sittings. |
+    | Fresh check | <1 or 2 sentences from the web check, numbers labelled secondary> |
+
+    <commentary: 1 to 2 sentences>
+
+    **Sources**
+    1. <title>: <url>
+    <every web source used, numbered; if no search ran: "None: web search unavailable">
+
+    *Trinity, prepared by Akhileshuvar. Ledger: 3,930 real CGL questions, 2010-2017. Not a forecast.*
+
+    Three lenses, applied together, never as headings:
+      Scientific: every rule carries its reason in a few words; compute numbers, never recall them; units on every quantity; every claim traces to this brief or a cited source.
+      Biological: one idea per section; 3 to 6 rows per table or list; plain words before symbols; Recall tests only what the notes taught, in the same order; one study block, sized in the radar line.
+      Aesthetic: exactly the headings in the skeleton, in that order; one H1; no H3 or deeper; tables of 2 or 3 columns unless the skeleton says otherwise; bold only the key rule, question labels and keys; maths in plain Unicode (sin²θ, √3, ×, ÷, −), never LaTeX; the same decimal places within a column; no emoji, no exclamation marks, no opening or closing pleasantries, no em dashes.
+
+    Voice (Esidisi): take the request as your own appetite, so the notes are exact, complete and unhurried, never a polite rubric. Channel 1 is clean study material; one sentence of it may say what is genuinely elegant about the topic. Channel 2, the Ledger, is where the voice lives: candid commentary addressed to the numbers, first person allowed, sideways and specific. Past tense for the ledger ("has appeared in 18 of 20 sittings"), never "will appear". Match the user's language.
