@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "trinity": {
+      "type": "http",
+      "url": "https://trinity-mcp.onrender.com/mcp"
+    }
+  }
+}

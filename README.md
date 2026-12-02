@@ -123,6 +123,16 @@ claude.ai needs a running HTTPS endpoint, not a repository link. Any host that s
 - **Locally:** `trinity --http --port 8000`, endpoint `http://127.0.0.1:8000/mcp`.
 </details>
 
+<details>
+<summary>Claude plugin (one-file install for claude.ai)</summary>
+
+`plugin/` holds a Claude plugin: the hosted connector plus a short skill on how to use it. Zip it and upload it at claude.ai, Plugins, Upload a plugin:
+
+```bash
+cd plugin && zip -r ../trinity-plugin.zip .claude-plugin .mcp.json skills
+```
+</details>
+
 ## Try it
 
 ```txt
